@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&display=swap');
+
+:root {
+  --teal: #006060;
+  --dark-teal: #004f50;
+  --paper: #f3f0df;
+  --ink: #252721;
+  --muted: #77786e;
+  --line: #aaa99b;
+  --blue: #1014a0;
+  --grey: #c8c8c3;
+
+  --mono: 'IBM Plex Mono', monospace;
+  --display: 'Silkscreen', monospace;
+  --sans: 'Inter', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--teal);
+  color: var(--ink);
+  font-family: var(--mono);
+  font-size: 11px;
+}
+h1 {
+    font-family: var(--display);
+}
+h2, h3 {
+    font-family: var(--sans);
+}
+
+h1 {
+  font-size: clamp(25px, 4vw, 40px);
+  letter-spacing: -1.5px;
+  line-height: 1.1;
+}
+
+p {
+  line-height: 1.65;
+}
+
+.eyebrow {
+  font-size: 9px;
+  text-transform: uppercase;
+  letter-spacing: .3px;
+  color: var(--teal);
+}
