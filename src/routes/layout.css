@@ -9,7 +9,7 @@
 }
 
 .desktop {
-    min-height: 100vh;
+    min-height: 25vh;
     padding: 16px;
     background: var(--paper);
 }
