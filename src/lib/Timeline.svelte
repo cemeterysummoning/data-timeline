@@ -8,8 +8,8 @@
     const categories = [
         {
         id: 'technological',
-        name: 'Technological / hardware developments',
-        color: '#006566',
+        name: 'Technological / hardware advancements',
+        color: '#000080',
         events: technological,
         lane: 0
         },

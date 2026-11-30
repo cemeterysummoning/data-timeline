@@ -15,7 +15,7 @@
 
 <article
   class="card"
-  style={`--accent: ${color}`}
+  style="border: 2px solid {color}"
 >
   {#if event.tag}
     <div class="card-tag">
@@ -42,10 +42,6 @@
             <a href="/sources/#{source}">[{source}]</a>
         {/each}
 
-      <!-- {#if event.source}
-        
-        <a href="/sources/#{event.source}">{event.source}</a>
-      {/if} -->
     </div>
 
   </div>
@@ -56,7 +52,6 @@
     width: 290px;
     box-sizing: border-box;
     background: #faf9f1;
-    border: 1px solid #252720;
   }
 
   .card-tag {

@@ -18,6 +18,8 @@ We also want to understand a puzzle about language: in an initial skim of The Ha
 These were the questions we sought out to answer in this historical research project. Data has come to occupy such a significant portion of our lives, to the point where it is perceived as a natural and always-existing concept; we argue that it is important to investigate where attitudes towards data came from, so that we may conduct a sober analysis of how it affects our increasingly digitalized lives.
 <br><br>
 Our research suggests there was no single moment when data became important. Data has always existed and has always been valuable: Gauss fit planetary observations with least squares, Leavitt measured stellar distances from brightness, governments built the punched card for the census, and every merchant has had to remember their customers. What changed was practical rather than conceptual. Data became machine-readable and obtainable, computers made it possible to store and sort it, networks made it transportable and sellable, and ownership became concentrated in a few hands. 
+<br><br>
+This digital exhibit is the consolidation of our work and exploration in this area. We hope you enjoy!
 </p>
 <br>
 <div style="width: 100%; text-align: center" class="flex flex-col items-center justify-center w-full">
