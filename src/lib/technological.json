@@ -3,6 +3,239 @@
         "year": 1890,
         "title": "The beginning of digital records",
         "description": "Punched-card tabulation (Hollerith). Hollerith patented an electro-mechanical tabulating machine on January 8, 1889, and the Census Bureau used it on the 1890 Census.",
-        "source": ["13", "14"]
+        "source": [
+            "13",
+            "14"
+        ]
+    },
+    {
+        "year": 1911,
+        "title": "IBM begins as CTR",
+        "description": "IBM began as the Computing-Tabulating-Recording Company (CTR), which made machines for record-keeping and measurement. It was later renamed International Business Machines to reflect its role in business management.",
+        "source": [
+            "111"
+        ]
+    },
+    {
+        "year": 1951,
+        "title": "UNIVAC I goes to the Census Bureau",
+        "description": "The Census Bureau accepted the first UNIVAC at the end of March 1951. It performed 1,905 operations per second and stored data on magnetic tape. The agency that had adopted punched cards in 1890 now moved to electronic computing.",
+        "source": [
+            "112",
+            "109"
+        ]
+    },
+    {
+        "year": 1952,
+        "title": "IBM’s first mainframe",
+        "description": "The IBM 701, first of the 700 series, was IBM’s first production electronic computer, installed at its headquarters in 1952. IBM called it an “Electronic Data Processing Machine,” and the 700/7000 line made IBM a mainframe company.",
+        "source": [
+            "113",
+            "114"
+        ]
+    },
+    {
+        "year": 1953,
+        "title": "Core memory at MIT",
+        "description": "MIT’s Whirlwind replaced unreliable tube memory with magnetic cores in August 1953. IBM’s 704 (1954), the machine LISP was first developed on, was the first mass-produced computer with core memory, which dominated until the 1970s.",
+        "source": [
+            "115",
+            "116",
+            "117"
+        ]
+    },
+    {
+        "year": 1956,
+        "title": "The first hard disk",
+        "description": "IBM’s 350 RAMAC disk held about 3.75 MB, the equivalent of 62,500 punched cards. RAMAC stood for Random Access Method of Accounting and Control: it was built for business records, not science.",
+        "source": [
+            "118",
+            "119"
+        ]
+    },
+    {
+        "year": 1962,
+        "title": "Apollo and the first chips",
+        "description": "NASA chose the MIT Instrumentation Lab to build the Apollo Guidance Computer, and MIT bet on the new integrated circuit. With about 200,000 chips, Apollo was the largest user of ICs through 1965 and helped create the chip market.",
+        "source": [
+            "120",
+            "121",
+            "122"
+        ]
+    },
+    {
+        "year": 1965,
+        "title": "Moore’s law",
+        "description": "Gordon Moore predicted that the number of components on a chip would double every year, revised in 1975 to every two years. His paper already expected chips to “perform data processing,” a phrase in industry use by 1965.",
+        "source": [
+            "123",
+            "124"
+        ]
+    },
+    {
+        "year": 1969,
+        "title": "The first ARPANET message",
+        "description": "On October 29, 1969, UCLA sent the first message over ARPANET to the Stanford Research Institute. The system crashed after two letters, so the first message was “lo”. Data could now move between distant machines.",
+        "source": [
+            "125",
+            "126"
+        ]
+    },
+    {
+        "year": 1970,
+        "title": "Swipe cards and electronic authorization",
+        "description": "IBM’s magnetic stripe became a US standard in 1969, and IBM tested stripe cards at Chicago O’Hare in January 1970. By 1973 BankAmericard authorized purchases through its electronic BASE system, turning paper slips into network records.",
+        "source": [
+            "127",
+            "128",
+            "129"
+        ]
+    },
+    {
+        "year": 1970,
+        "title": "Chips replace core memory",
+        "description": "The Intel 1103, a 1,024-bit memory chip at about one cent per bit, was the first serious challenge to magnetic core memory. Memory began to follow Moore’s law.",
+        "source": [
+            "130"
+        ]
+    },
+    {
+        "year": 1970,
+        "title": "The relational model of data",
+        "description": "IBM’s E. F. Codd proposed that people should be able to query data without knowing how it is physically stored. This was a software idea, but it separated data from the machine that held it.",
+        "source": [
+            "131",
+            "132"
+        ]
+    },
+    {
+        "year": 1971,
+        "title": "The first microprocessor",
+        "description": "The Intel 4004 put a whole processor on one chip: 4 bits, 2,300 transistors and a clock of up to 740 kHz. Some references list 108 kHz, a figure that matches its 10.8-microsecond instruction cycle rather than its clock speed.",
+        "source": [
+            "133",
+            "134",
+            "135"
+        ]
+    },
+    {
+        "year": 1974,
+        "title": "The first barcode scan",
+        "description": "A pack of Juicy Fruit gum was the first item scanned with a UPC barcode, at a Marsh supermarket in Troy, Ohio. IBM’s checkout system linked the scanner to a mainframe, so every purchase became a data record.",
+        "source": [
+            "136",
+            "137"
+        ]
+    },
+    {
+        "year": 1981,
+        "title": "The IBM PC",
+        "description": "IBM introduced its Personal Computer, built from off-the-shelf parts, and sold 65,000 in four months. Data entry and storage spread into ordinary offices.",
+        "source": [
+            "138"
+        ]
+    },
+    {
+        "year": 1984,
+        "title": "A computer built for databases",
+        "description": "Teradata’s DBC/1012 used many Intel microprocessors in parallel as a back-end database machine for mainframes. Hardware was now designed around data rather than calculation.",
+        "source": [
+            "139"
+        ]
+    },
+    {
+        "year": 1985,
+        "title": "The Connection Machine",
+        "description": "Danny Hillis designed the Connection Machine for his MIT PhD at the AI Lab. The CM-1 had 65,536 simple processors working in parallel, was designed for AI problems, and was programmed in Lisp dialects.",
+        "source": [
+            "140",
+            "141",
+            "142"
+        ]
+    },
+    {
+        "year": 1986,
+        "title": "ATI’s first graphics card",
+        "description": "ATI, founded in Canada in 1985, had its first product on the market within a year: the Graphics Solution, a PC graphics card. Its stated mission was to design its own video acceleration chips.",
+        "source": [
+            "143",
+            "144"
+        ]
+    },
+    {
+        "year": 1987,
+        "title": "RAID: many cheap disks",
+        "description": "Berkeley researchers argued that faster processors would be wasted unless storage kept up, and proposed arrays of cheap PC disks in place of one expensive drive. The paper is still assigned reading in MIT’s 6.033.",
+        "source": [
+            "145"
+        ]
+    },
+    {
+        "year": 1992,
+        "title": "The first terabyte database",
+        "description": "In late 1992 Teradata delivered the first system with over a terabyte of usable space: a data warehouse that let Walmart analyze its business on a mass scale. The first terabyte belonged to a retailer.",
+        "source": [
+            "146",
+            "147"
+        ]
+    },
+    {
+        "year": 1997,
+        "title": "“Big data” gets its name",
+        "description": "NASA Ames researchers Michael Cox and David Ellsworth called data sets too large for memory and disk “the problem of big data,” naming a hardware limit. Silicon Graphics had used the term in ads since 1996.",
+        "source": [
+            "148",
+            "149"
+        ]
+    },
+    {
+        "year": 2001,
+        "title": "More data beats better algorithms",
+        "description": "Michele Banko and Eric Brill showed that simple learning methods kept improving when trained on far more text than usual, often gaining more than switching to a better algorithm.",
+        "source": [
+            "150"
+        ]
+    },
+    {
+        "year": 2004,
+        "title": "MapReduce",
+        "description": "Google described a way to process many terabytes across thousands of inexpensive machines. The approach borrowed the map and reduce operations from Lisp and other functional languages.",
+        "source": [
+            "151"
+        ]
+    },
+    {
+        "year": 2005,
+        "title": "The end of free speedups",
+        "description": "Around 2005 chipmakers stopped making single cores much faster and began adding more cores instead, partly because Dennard scaling had broken down. Performance now required parallelism.",
+        "source": [
+            "152"
+        ]
+    },
+    {
+        "year": 2009,
+        "title": "GPUs for machine learning",
+        "description": "Stanford researchers trained neural networks on graphics processors up to 70 times faster than on a dual-core CPU, opening the way for GPUs in machine learning.",
+        "source": [
+            "153"
+        ]
+    },
+    {
+        "year": 2012,
+        "title": "AlexNet",
+        "description": "A neural network trained on two gaming GPUs won the ImageNet challenge by a wide margin. The authors wrote that their results could improve simply by waiting for faster GPUs and bigger datasets.",
+        "source": [
+            "154"
+        ]
+    },
+    {
+        "year": 2015,
+        "title": "Chips built for AI",
+        "description": "Google’s Tensor Processing Unit, a custom chip for neural networks, ran in its data centers for over a year before its May 2016 announcement. Its designers argued that with Moore’s law ending, specialized chips were the future.",
+        "source": [
+            "155",
+            "156",
+            "157"
+        ]
     }
 ]

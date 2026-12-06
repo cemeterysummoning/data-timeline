@@ -19,6 +19,8 @@ These were the questions we sought out to answer in this historical research pro
 <br><br>
 Our research suggests there was no single moment when data became important. Data has always existed and has always been valuable: Gauss fit planetary observations with least squares, Leavitt measured stellar distances from brightness, governments built the punched card for the census, and every merchant has had to remember their customers. What changed was practical rather than conceptual. Data became machine-readable and obtainable, computers made it possible to store and sort it, networks made it transportable and sellable, and ownership became concentrated in a few hands. 
 <br><br>
+Big data did not begin, nor will it end, with big tech. The world we live in today is a consequence of the organization of our society around finances and capital, and its progression we see today evolved through a set of specific, financialized attitudes towards information that was never inherent in the abstract concept of data in the first place.
+<br><br>
 This digital exhibit is the consolidation of our work and exploration in this area. We hope you enjoy!
 </p>
 <br>

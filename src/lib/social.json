@@ -11,17 +11,82 @@
         "description": "The concept of loans and financial borrowing on an individual basis is popularized, and the first organizations devoted to monitoring the 'creditworthiness' of individual consumers for private matters appears.",
         "source": ["11"]
     },
+     {
+        "year": 1917,
+        "title": "Direct mail becomes an industry",
+        "description": "A trade group, the Direct Mail Advertising Association, formed in 1917. In 1928 the Post Office created bulk-mail rates to handle the volume of advertising mail.",
+        "source": [
+            "01", "02", "03"
+        ]
+    },
     {
-        "year": 1960,
-        "title": "A manual machine-learning?",
-        "description": "1960s direct-mail campaigns scored donors from index cards, a kind of machine learning done by hand.",
-        "source": ["01", "02", "03"]
+        "year": 1942,
+        "title": "Mailing lists become a product",
+        "description": "During World War II, mailing-list companies saw direct mail becoming a major industry. They kept cabinets of cards for private lists they could rent out. The list itself was the commodity.",
+        "source": [
+            "165"
+        ]
+    },
+    {
+        "year": 1958,
+        "title": "Credit scoring begins",
+        "description": "Fair Isaac wrote to the 50 largest US credit grantors about credit scoring; only American Investment replied. Scoring was still handwork: at Spiegel’s, women used punch cards and mechanical calculators. Fair Isaac later built the first bank card scorecard.",
+        "source": [
+            "166",
+            "167"
+        ]
+    },
+    {
+        "year": 1961,
+        "title": "“Direct marketing” gets a name",
+        "description": "Lester Wunderman coined “direct marketing” in a 1961 speech to a mail-order trade group. In 1967, at MIT, he defined it in a talk titled “Direct Marketing: The New Revolution in Selling.”",
+        "source": [
+            "168",
+            "169"
+        ]
+    },
+    {
+        "year": 1963,
+        "title": "ZIP Codes",
+        "description": "The Post Office introduced five-digit ZIP Codes on July 1, 1963, planning for machine sorting. Addresses became codes, making targeted mass mail practical.",
+        "source": [
+            "170",
+            "171"
+        ]
+    },
+    {
+        "year": 1965,
+        "title": "Political direct mail, by hand",
+        "description": "After Goldwater’s 1964 loss, Richard Viguerie and several women he hired copied about 12,500 donor names by hand from public House records. The handwritten list started his direct-mail firm, which by the 1970s ran on IBM computers mailing millions of letters.",
+        "source": [
+            "172",
+            "173"
+        ]
+    },
+    {
+        "year": 1966,
+        "title": "Credit cards by the million",
+        "description": "From 1966 to 1970, banks mailed tens of millions of credit cards nobody had asked for, over 100 million by one estimate, and only about half checked credit first. The industry ran on the mail, whose volume had more than doubled since 1940.",
+        "source": [
+            "163",
+            "164"
+        ]
     },
     {
         "year": 1967,
         "title": "The Recognition of Information Processing as a Discipline",
         "description": "The Information Processing Services (IPS) department is formed within the School of Engineering at MIT. Its goals were to coordinate the development of information processing capability at the Institute, and to strengthen and reorganize the Computation Center, the central computer facility established in 1957.",
         "source": ["04"]
+    },
+    {
+        "year": 1974,
+        "title": "Neighborhoods as data: PRIZM",
+        "description": "Claritas founder Jonathan Robbin clustered Census data for 240,000 block groups into 40 lifestyle types matched to ZIP Codes, creating PRIZM in 1974. Marketers used it to target bulk mail; Equifax sold a similar system, MicroVision.",
+        "source": [
+            "160",
+            "161",
+            "162"
+        ]
     },
     {
         "year": 1975,
@@ -34,6 +99,15 @@
         "title": "Data Processing as Engineering",
         "description": "MIT introduces 'Data Processing' courses to its catalog. This act functions as an institutional acknowledgement of data-handling as an engineering discipline, one that requires formalized training and specific methodological classes.",
         "source": ["07"]
+    },
+    {
+        "year": 1989,
+        "title": "The FICO score",
+        "description": "Fair Isaac launched the first general-purpose consumer credit score: one number any lender could use, available from all three credit bureaus by 1991. In 1984 it had launched PreScore, for screening direct-mail credit offers.",
+        "source": [
+            "158",
+            "159"
+        ]
     },
     {
         "year": 1990,

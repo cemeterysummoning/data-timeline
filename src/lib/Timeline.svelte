@@ -46,7 +46,7 @@
     );
     }
 
-    const laneHeight = 350;
+    const laneHeight = 200;
     // @ts-ignore
 
     // @ts-ignore
@@ -68,6 +68,7 @@
     function getY(event) {
         return event.lane * laneHeight;
     }
+    const bubbleSize = 54;
 </script>
 
 <div class="timeline-scroll">
@@ -89,7 +90,7 @@
 
     <div class="axis"></div>
 
-    {#each [1840, 1850, 1860, 1870, 1880, 1890, 1900, 1920, 1940, 1960, 1980, 2000, 2020] as year}
+    {#each [1840, 1850, 1860, 1870, 1880, 1890, 1900, 1920, 1940, 1950, 1960, 1980, 2000, 2020] as year}
       <div
         class="year-marker"
         style={`left: ${getX(year)}px`}
@@ -102,11 +103,11 @@
   <div
     class="event"
     style={`
-      left: ${getX(event.year) - cardWidth / 2}px;
-      top: ${getY(event) + 132}px;
-      --accent: ${event.color};
-      --connector-height: ${getY(event) + 77}px;
-    `}
+    left: ${getX(event.year) - bubbleSize / 2}px;
+    top: ${getY(event) + 132}px;
+    --accent: ${event.color};
+    --connector-height: ${getY(event) + 77}px;
+  `}
   >
     <div class="connector"></div>
     <div class="marker"></div>
@@ -140,7 +141,7 @@
     width: 100%;
     height: 350px;
     box-sizing: border-box;
-    border-bottom: 1px solid #d5d2c5;
+    /* border-bottom: 1px solid #d5d2c5; */
   }
 
   .lane-label {
@@ -178,7 +179,7 @@
 
 .event {
   position: absolute;
-  width: 290px;
+  width: 54px;
   z-index: 1;
 }
 
@@ -214,4 +215,5 @@
   position: relative;
   z-index: 1;
 }
+
 </style>
