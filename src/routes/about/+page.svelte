@@ -3,7 +3,7 @@
 </script>
 
 <p>
-    This project was created by Ace Chun and Manushaqe Muco for STS.083: Computers and Social Change. 
+    This project was created by Ace Chun and Manushaqe Muco for STS.083: Computers and Social Change, Fall 2026.
 </p>
 <br>
 <p>
