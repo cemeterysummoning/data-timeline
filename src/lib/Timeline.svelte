@@ -29,12 +29,12 @@
         }
     ];
 
-    const startYear = 1890;
+    const startYear = 1840;
     const endYear = 2026;
 
     const cardWidth = 290;
     const edgePadding = cardWidth / 2 + 20;
-    const timelineWidth = 2400;
+    const timelineWidth = 4800;
     const contentWidth = timelineWidth - edgePadding * 2;
     // Timeline year -> horizontal pixel position
     // @ts-ignore
@@ -89,7 +89,7 @@
 
     <div class="axis"></div>
 
-    {#each [1890, 1900, 1920, 1940, 1960, 1980, 2000, 2020] as year}
+    {#each [1840, 1890, 1900, 1920, 1940, 1960, 1980, 2000, 2020] as year}
       <div
         class="year-marker"
         style={`left: ${getX(year)}px`}
@@ -103,9 +103,9 @@
     class="event"
     style={`
       left: ${getX(event.year) - cardWidth / 2}px;
-      top: ${getY(event) + 75}px;
+      top: ${getY(event) + 132}px;
       --accent: ${event.color};
-      --connector-height: ${getY(event) + 20}px;
+      --connector-height: ${getY(event) + 77}px;
     `}
   >
     <div class="connector"></div>
@@ -139,13 +139,14 @@
     left: 0;
     width: 100%;
     height: 350px;
+    box-sizing: border-box;
     border-bottom: 1px solid #d5d2c5;
   }
 
   .lane-label {
     position: absolute;
     left: 10px;
-    top: 8px;
+    top: 65px;
     color: var(--accent);
     font: bold 12px monospace;
     text-transform: uppercase;
@@ -178,6 +179,11 @@
 .event {
   position: absolute;
   width: 290px;
+  z-index: 1;
+}
+
+.event:hover {
+  z-index: 100;
 }
 
 /* Connector behind all cards */

@@ -1,5 +1,11 @@
 [
     {
+        "year": 1840,
+        "title": "Constructing Financial Data",
+        "description": "The first credit surveillance systems are created by credit reporting firms. The data gathered by these systems served to supplement decisions on whether a customer could be 'trusted' with a loan; whether a customer had a propensity to make 'good' or 'bad' financial decisions. Data gathering began systematically and commercially as a way to gate access to financial discourses under American capitalism.",
+        "source": ["11"]
+    },
+    {
         "year": 1960,
         "title": "A manual machine-learning?",
         "description": "1960s direct-mail campaigns scored donors from index cards, a kind of machine learning done by hand.",
@@ -31,7 +37,7 @@
     },
     {
         "year": 2000,
-        "title": "Concerns of Anonymization",
+        "title": "Concerns over Anonymization",
         "description": "Computer scientists and information theoreticians note that, even when data is anonymized and amassed into large datasets. Concerns over the impossibility of digital privacy are thus amplified and supplied with scientific evidence.",
         "source": ["10"]
     }

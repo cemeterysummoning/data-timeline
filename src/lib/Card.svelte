@@ -52,6 +52,8 @@
     width: 290px;
     box-sizing: border-box;
     background: #faf9f1;
+    position: relative;
+    /* z-index: 1; */
   }
 
   .card-tag {

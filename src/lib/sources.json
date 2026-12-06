@@ -48,5 +48,10 @@
         "id": "10",
         "url": "https://dataprivacylab.org/projects/identifiability/paper1.pdf",
         "citation": "L. Sweeney, Simple Demographics Often Identify People Uniquely. Carnegie Mellon University, Data Privacy Working Paper 3. Pittsburgh 2000."
+    },
+    {
+        "id": "11",
+        "url": "https://www.jstor.org/stable/10.7312/laue16808.4?seq=6",
+        "citation": "Lauer, Josh. “Introduction.” In Creditworthy: A History of Consumer Surveillance and Financial Identity in America. Columbia University Press, 2017. http://www.jstor.org/stable/10.7312/laue16808.4."
     }
 ]
