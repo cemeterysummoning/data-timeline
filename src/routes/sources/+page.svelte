@@ -13,4 +13,5 @@
 {#each sourcelist as source}
     <div id={source.id}><a href={source.url} id="source-link">[{source.id}]</a> 
         <p style="padding-left: 2em">{source.citation}</p></div>
+    <br>
 {/each}

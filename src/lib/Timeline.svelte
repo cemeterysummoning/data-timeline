@@ -89,7 +89,7 @@
 
     <div class="axis"></div>
 
-    {#each [1840, 1890, 1900, 1920, 1940, 1960, 1980, 2000, 2020] as year}
+    {#each [1840, 1850, 1860, 1870, 1880, 1890, 1900, 1920, 1940, 1960, 1980, 2000, 2020] as year}
       <div
         class="year-marker"
         style={`left: ${getX(year)}px`}

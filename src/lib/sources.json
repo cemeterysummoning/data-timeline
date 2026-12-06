@@ -53,5 +53,20 @@
         "id": "11",
         "url": "https://www.jstor.org/stable/10.7312/laue16808.4?seq=6",
         "citation": "Lauer, Josh. “Introduction.” In Creditworthy: A History of Consumer Surveillance and Financial Identity in America. Columbia University Press, 2017. http://www.jstor.org/stable/10.7312/laue16808.4."
+    },
+    {
+        "id": "12", 
+        "url": "https://www.jstor.org/stable/1321160?seq=1",
+        "citation": "Warren, Samuel D., and Louis D. Brandeis. “The Right to Privacy.” Harvard Law Review 4, no. 5 (1890): 193–220. https://doi.org/10.2307/1321160."
+    },
+    {
+        "id": "13",
+        "url": "https://www.census.gov/about/history/stories/monthly/2016/january-2016.html",
+        "citation": "Gauthier, Jason G. “January 2016: Herman Hollerith and Mechanical Tabulation.” Census.gov, May 21, 2025. https://www.census.gov/about/history/stories/monthly/2016/january-2016.html."
+    },
+    {
+        "id": "14",
+        "url": "https://www.computerhistory.org/revolution/punched-cards/2/2", 
+        "citation": "“Computer History Museum.” Making Sense of the Census: Hollerith’s Punched Card Solution. Accessed December 6, 2026. https://www.computerhistory.org/revolution/punched-cards/2/2. "
     }
 ]

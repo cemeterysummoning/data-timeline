@@ -15,6 +15,10 @@
 We also thank Professor Mariel Garcia-Montes for being an amazing teacher for this class throughout the semester 
     and for providing us with the opportunity and support for us to pursue these research questions we find fascinating and increasingly important in our digital age.
 </p>
+<br>
+<p>
+    AI usage statement: AI was not used at any point in the research or writing process for this project. In addition, this website was coded entirely from scratch by hand, but AI tools were consulted for debugging errors and fixing bugs in Svelte, the framework used to code up this website. All images are sourced from historical records or were hand-drawn.
+</p>
 
 <div style="width: 100%; text-align: center" class="flex flex-col items-center justify-center w-full">
     
