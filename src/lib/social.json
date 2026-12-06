@@ -3,6 +3,17 @@
         "year": 1960,
         "title": "A manual machine-learning?",
         "description": "1960s direct-mail campaigns scored donors from index cards, a kind of machine learning done by hand.",
-        "source": ["01", "02"]
+        "source": ["01", "02", "03"]
+    },
+    {
+        "year": 1967,
+        "title": "The Recognition of Information Processing as a Discipline",
+        "description": "The Information Processing Services (IPS) department is formed within the School of Engineering at MIT. Its goals were to coordinate the development of information processing capability at the Institute, and to strengthen and reorganize the Computation Center, the central computer facility established in 1957.",
+        "source": ["04"]
+    },
+    {
+        "year": 1973,
+        "title": "The Emergence of 'Big Data'",
+        "description": "Sociologists begin to study how transactional data and record-keeping are integral to the operations of American credit card companies. They begin to formulate concerns over existing frameworks of surveillance and social control, amidst technological advances that allowed more efficient information gathering."
     }
 ]
