@@ -1,4 +1,4 @@
-<<script>
+<script>
     import sources from '../../lib/sources.json';
     // Sources are listed in number order, matching the numbers on the cards.
     // @ts-ignore
