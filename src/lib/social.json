@@ -136,5 +136,13 @@
         "source": [
             "74"
         ]
+    },
+    {
+        "year": 2012,
+        "title": "Consumer Surveillance in the News",
+        "description": "News sources begin reporting on Target's deep customer mining projects, leading to infamous cases such as predicting a pregnancy based solely on products searched for and bought. Concerns about transactional data revealing personal information begin to dominate the discourse around data.",
+        "source": [
+            "110", "68"
+        ]
     }
 ]
