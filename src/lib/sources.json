@@ -1,567 +1,605 @@
 [
     {
         "id": "01",
-        "url": "https://en.wikipedia.org/wiki/Direct_mail_fundraising",
-        "citation": "Direct mail fundraising - Wikipedia. Accessed November 30, 2026. https://en.wikipedia.org/wiki/Direct_mail_fundraising."
+        "url": "https://www.census.gov/about/history/stories/monthly/2016/january-2016.html",
+        "citation": "Gauthier, J. G. (2025, May 21). January 2016: Herman Hollerith and mechanical tabulation. U.S. Census Bureau."
     },
     {
         "id": "02",
-        "url": "https://www.saturdayeveningpost.com/2019/12/the-junk-mail-men-selling-your-data-for-a-century/",
-        "citation": "Gilmore, Nicholas. “The ‘Junk Mail’ Men: Selling Your Data for over a Century | the Saturday Evening Post.” Saturday Evening Post, December 6, 2019. https://www.saturdayeveningpost.com/2019/12/the-junk-mail-men-selling-your-data-for-a-century/."
+        "url": "https://www.computerhistory.org/revolution/punched-cards/2/2",
+        "citation": "Computer History Museum. (n.d.). Making sense of the census: Hollerith’s punched card solution. Revolution: The First 2000 Years of Computing."
     },
     {
         "id": "03",
-        "url": "https://www.jstor.org/stable/j.ctv2n4w5r7",
-        "citation": "Moriyama, Takahito. Empire of Direct Mail: How Conservative Marketing Persuaded Voters and Transformed the Grassroots. University Press of Kansas, 2022. https://doi.org/10.2307/j.ctv2n4w5r7."
+        "url": "https://www.ibm.com/history/ctr-and-ibm",
+        "citation": "IBM. (n.d.). CTR and IBM. IBM History."
     },
     {
         "id": "04",
-        "url": "https://archivesspace.mit.edu/repositories/2/archival_objects/103089",
-        "citation": "Personnel Department - W. J. Burner, Data processing fundamentals course, 1982 August to 1983 June, Box: 9. Massachusetts Institute of Technology, Information Processing Services records, AC-0365. Massachusetts Institute of Technology. Libraries. Department of Distinctive Collections. https://archivesspace.mit.edu/repositories/2/archival_objects/103089 Accessed November 22, 2026."
+        "url": "https://www.wikipedia.org/wiki/UNIVAC_I",
+        "citation": "UNIVAC I. (n.d.). In Wikipedia."
     },
     {
         "id": "05",
-        "url": "https://www.researchgate.net/publication/274189528_Private_Lives_and_Public_Surveillance_Social_Control_in_the_Computer_Age",
-        "citation": "Pepinsky, Harold E., and James B. Rule. “Private Lives and Public Surveillance: Social Control in the Computer Age.” Social Forces 53, no. 4 (1975): 669. https://doi.org/10.2307/2576509."
+        "url": "https://www.ibm.com/history/700",
+        "citation": "IBM. (n.d.). The IBM 700 series. IBM History."
     },
     {
         "id": "06",
-        "url": "https://journals.sagepub.com/doi/full/10.1177/2053951720907632",
-        "citation": "Lauer, Josh. “Plastic Surveillance: Payment Cards and the History of Transactional Data, 1888 to Present.” Big Data &amp; Society 7, no. 1 (2020): 205395172090763. https://doi.org/10.1177/2053951720907632."
+        "url": "https://columbia.edu/cu/computinghistory/701.html",
+        "citation": "Columbia University. (n.d.). The IBM 701 Defense Calculator. Columbia University Computing History."
     },
     {
         "id": "07",
-        "url": "https://archivesspace.mit.edu/repositories/2/archival_objects/103089",
-        "citation": "Personnel Department - W. J. Burner, Data processing fundamentals course, 1982 August–1983 June, Box: 9. Massachusetts Institute of Technology, Information Processing Services records, AC-0365. Massachusetts Institute of Technology. Libraries. Department of Distinctive Collections."
+        "url": "https://www.computerhistory.org/storageengine/whirlwind-computer-debuts-core-memory/",
+        "citation": "Computer History Museum. (n.d.). 1953: Whirlwind computer debuts core memory. The Storage Engine."
     },
     {
         "id": "08",
-        "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2152421",
-        "citation": "Diebold, Francis X. On the origin(s) and development of the term “big data,” 2012. https://doi.org/10.2139/ssrn.2152421."
+        "url": "https://columbia.edu/cu/computinghistory/704.html",
+        "citation": "Columbia University. (n.d.). The IBM 704. Columbia University Computing History."
     },
     {
         "id": "09",
-        "url": "https://www.usenix.org/conference/1999-usenix-annual-technical-conference/big-data-and-next-wave-infrastress-problems",
-        "citation": "Mashey, John R. “Big Data and the Next Wave of InfraStress Problems, Solutions, Opportunities.” 1999 USENIX Annual Technical Conference (USENIX ATC 99) (Monterey, CA), June 1999. https://www.usenix.org/conference/1999-usenix-annual-technical-conference/big-data-and-next-wave-infrastress-problems."
+        "url": "https://en.wikipedia.org/wiki/IBM_704",
+        "citation": "IBM 704. (n.d.). In Wikipedia."
     },
     {
         "id": "10",
-        "url": "https://dataprivacylab.org/projects/identifiability/paper1.pdf",
-        "citation": "L. Sweeney, Simple Demographics Often Identify People Uniquely. Carnegie Mellon University, Data Privacy Working Paper 3. Pittsburgh 2000."
+        "url": "https://www.computerhistory.org/revolution/story/233",
+        "citation": "Computer History Museum. (n.d.). The first disk drive: RAMAC 350. Revolution: The First 2000 Years of Computing.",
+        "also": [
+            {
+                "label": "Storage Engine: “1956: First Commercial Hard Disk Drive Shipped”",
+                "url": "https://www.computerhistory.org/storageengine/first-commercial-hard-disk-drive-shipped/"
+            }
+        ]
     },
     {
         "id": "11",
-        "url": "https://www.jstor.org/stable/10.7312/laue16808.4?seq=6",
-        "citation": "Lauer, Josh. “Introduction.” In Creditworthy: A History of Consumer Surveillance and Financial Identity in America. Columbia University Press, 2017. http://www.jstor.org/stable/10.7312/laue16808.4."
+        "url": "https://www.asme.org/about-asme/engineering-history/landmarks/90-IBM-350-RAMAC-Disk-File",
+        "citation": "American Society of Mechanical Engineers. (n.d.). #90 IBM 350 RAMAC disk file. Engineering History Landmarks."
     },
     {
         "id": "12",
-        "url": "https://www.jstor.org/stable/1321160?seq=1",
-        "citation": "Warren, Samuel D., and Louis D. Brandeis. “The Right to Privacy.” Harvard Law Review 4, no. 5 (1890): 193–220. https://doi.org/10.2307/1321160."
+        "url": "https://airandspace.si.edu/stories/editorial/apollo-guidance-computer-and-first-silicon-chips",
+        "citation": "Smithsonian National Air and Space Museum. (2015, October 14). The Apollo Guidance Computer and the first silicon chips."
     },
     {
         "id": "13",
-        "url": "https://www.census.gov/about/history/stories/monthly/2016/january-2016.html",
-        "citation": "Gauthier, Jason G. “January 2016: Herman Hollerith and Mechanical Tabulation.” Census.gov, May 21, 2025. https://www.census.gov/about/history/stories/monthly/2016/january-2016.html."
+        "url": "https://www.computerhistory.org/semiconductor/timeline/1962-Apollo.html",
+        "citation": "Computer History Museum. (n.d.). 1962: Aerospace systems are the first applications for ICs in computers. The Silicon Engine."
     },
     {
         "id": "14",
-        "url": "https://www.computerhistory.org/revolution/punched-cards/2/2",
-        "citation": "“Computer History Museum.” Making Sense of the Census: Hollerith’s Punched Card Solution. Accessed December 6, 2026. https://www.computerhistory.org/revolution/punched-cards/2/2. "
+        "url": "https://web.mit.edu/AEROASTRO/news/magazine/aeroastro6/mit-apollo.html",
+        "citation": "MIT Department of Aeronautics and Astronautics. (n.d.). MIT and Apollo. AeroAstro, (6)."
+    },
+    {
+        "id": "15",
+        "url": "https://pages.cs.wisc.edu/~markhill/restricted/electronics65_moore.pdf",
+        "citation": "Moore, G. E. (1965). Cramming more components onto integrated circuits. Electronics, 38(8)."
+    },
+    {
+        "id": "16",
+        "url": "https://www.computerhistory.org/semiconductor/timeline/1965-Moore.html",
+        "citation": "Computer History Museum. (n.d.). 1965: “Moore’s Law” predicts the future of integrated circuits. The Silicon Engine."
+    },
+    {
+        "id": "17",
+        "url": "https://www.lk.cs.ucla.edu/internet_first_words.html",
+        "citation": "Kleinrock, L. (n.d.). The day the infant Internet uttered its first words. UCLA."
+    },
+    {
+        "id": "18",
+        "url": "https://sri.com/hoi/arpanet/",
+        "citation": "SRI International. (n.d.). ARPANET."
+    },
+    {
+        "id": "19",
+        "url": "https://www.historyofinformation.com/detail.php?id=2318",
+        "citation": "HistoryofInformation.com. (n.d.). IBM performs the first test of magnetic stripe transaction card technology."
+    },
+    {
+        "id": "20",
+        "url": "https://ibm.com/history/magnetic-stripe",
+        "citation": "IBM. (n.d.). The magnetic stripe. IBM History."
+    },
+    {
+        "id": "21",
+        "url": "https://rd.springer.com/chapter/10.1007/978-1-84996-139-4_4",
+        "citation": "Stearns, D. L. (2011). Automating authorization: BASE. In Electronic value exchange: Origins of the VISA electronic payment system. Springer."
+    },
+    {
+        "id": "22",
+        "url": "https://www.computerhistory.org/storageengine/semiconductors-compete-with-magnetic-cores/",
+        "citation": "Computer History Museum. (n.d.). 1970: Semiconductors compete with magnetic cores. The Storage Engine."
+    },
+    {
+        "id": "23",
+        "url": "https://web.eecs.umich.edu/~michjc/eecs584/Papers/codd_1970.pdf",
+        "citation": "Codd, E. F. (1970). A relational model of data for large shared data banks. Communications of the ACM, 13(6), 377–387."
+    },
+    {
+        "id": "24",
+        "url": "https://www.ibm.com/history/relational-database",
+        "citation": "IBM. (n.d.). The relational database. IBM History."
+    },
+    {
+        "id": "25",
+        "url": "https://www.intel.com/content/www/us/en/history/museum-story-of-intel-4004.html",
+        "citation": "Intel. (n.d.). Intel’s first microprocessor. Intel Museum."
+    },
+    {
+        "id": "26",
+        "url": "https://universemagazine.com/en/intel-4004-2300-transistors-that-transformed-the-world/",
+        "citation": "Universe Magazine. (n.d.). Intel 4004: 2,300 transistors that transformed the world."
+    },
+    {
+        "id": "27",
+        "url": "https://processordb.mit.edu/cpu/9700",
+        "citation": "MIT FutureTech. (n.d.). Intel 4004 (Entry 9700). MIT Processor Database."
+    },
+    {
+        "id": "28",
+        "url": "https://history.com/this-day-in-history/june-26/barcode-scanner-invention-first-use",
+        "citation": "HISTORY.com Editors. (n.d.). Pack of chewing gum becomes first-ever item scanned with a UPC barcode. HISTORY."
+    },
+    {
+        "id": "29",
+        "url": "https://www.ibm.com/mx-es/history/upc",
+        "citation": "IBM. (n.d.). The UPC. IBM History."
+    },
+    {
+        "id": "30",
+        "url": "https://carleton.ca/scs/vintage-computing/item/vin29/",
+        "citation": "Carleton University School of Computer Science. (n.d.). IBM 5150 (original PC). Vintage Computing Collection."
+    },
+    {
+        "id": "31",
+        "url": "https://en.wikipedia.org/wiki/DBC_1012",
+        "citation": "DBC 1012. (n.d.). In Wikipedia."
+    },
+    {
+        "id": "32",
+        "url": "https://www.computerhistory.org/revolution/story/73",
+        "citation": "Computer History Museum. (n.d.). The Connection Machine. Revolution: The First 2000 Years of Computing."
+    },
+    {
+        "id": "33",
+        "url": "https://historyofinformation.com/detail.php?id=5464",
+        "citation": "HistoryofInformation.com. (n.d.). Connection Machine CM-1."
+    },
+    {
+        "id": "34",
+        "url": "https://dspace.mit.edu/handle/1721.1/14719",
+        "citation": "Hillis, W. D. (1988). The Connection Machine [Doctoral dissertation, Massachusetts Institute of Technology]. DSpace@MIT."
+    },
+    {
+        "id": "35",
+        "url": "https://www.techspot.com/article/2689-ati-technologies-history/",
+        "citation": "TechSpot. (n.d.). The history of ATI Technologies."
+    },
+    {
+        "id": "36",
+        "url": "https://www.dosdays.co.uk/topics/Manufacturers/ati.php",
+        "citation": "DOS Days. (n.d.). ATi Technologies."
+    },
+    {
+        "id": "37",
+        "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/1987/CSD-87-391.html",
+        "citation": "Patterson, D. A., Gibson, G., & Katz, R. H. (1987). A case for redundant arrays of inexpensive disks (RAID) (Technical Report UCB/CSD-87-391). University of California, Berkeley.",
+        "also": [
+            {
+                "label": "SIGMOD 1988 version (MIT 6.033 reading)",
+                "url": "https://web.mit.edu/6.033/2015/wwwdocs/papers/Patterson88.pdf"
+            }
+        ]
+    },
+    {
+        "id": "38",
+        "url": "https://www.teradata.com/blogs/is-the-centralized-data-warehouse-dead",
+        "citation": "Teradata. (n.d.). Is the centralized data warehouse dead? Teradata Blog."
+    },
+    {
+        "id": "39",
+        "url": "https://www.fool.com/investing/general/2013/02/27/what-makes-teradata-one-of-americas-best-companies.aspx",
+        "citation": "The Motley Fool. (2013, February 27). What makes Teradata one of America’s best companies."
+    },
+    {
+        "id": "40",
+        "url": "https://wordspy.com/words/big-data",
+        "citation": "Word Spy. (n.d.). Big data."
+    },
+    {
+        "id": "41",
+        "url": "https://arxiv.org/pdf/2008.05835",
+        "citation": "Diebold, F. X. (2020). “Big data” and its origins (arXiv:2008.05835). arXiv."
+    },
+    {
+        "id": "42",
+        "url": "https://www.microsoft.com/en-us/research/publication/scaling-to-very-very-large-corpora-for-natural-language-disambiguation/",
+        "citation": "Banko, M., & Brill, E. (2001). Scaling to very very large corpora for natural language disambiguation. In Proceedings of the 39th Annual Meeting of the Association for Computational Linguistics. Association for Computational Linguistics."
+    },
+    {
+        "id": "43",
+        "url": "https://www.usenix.org/legacy/events/osdi04/tech/full_papers/dean/dean_html/index.html",
+        "citation": "Dean, J., & Ghemawat, S. (2004). MapReduce: Simplified data processing on large clusters. In Proceedings of the 6th Symposium on Operating Systems Design and Implementation (OSDI ’04). USENIX."
+    },
+    {
+        "id": "44",
+        "url": "https://www.microsoft.com/en-us/research/?p=1041987",
+        "citation": "Esmaeilzadeh, H., Blem, E., St. Amant, R., Sankaralingam, K., & Burger, D. (2011). Dark silicon and the end of multicore scaling. In Proceedings of the 38th Annual International Symposium on Computer Architecture (ISCA 2011). ACM."
+    },
+    {
+        "id": "45",
+        "url": "https://icml.cc/imls/conferences/2009/papers/218.pdf",
+        "citation": "Raina, R., Madhavan, A., & Ng, A. Y. (2009). Large-scale deep unsupervised learning using graphics processors. In Proceedings of the 26th International Conference on Machine Learning (ICML 2009). ACM."
+    },
+    {
+        "id": "46",
+        "url": "https://cacm.acm.org/research/imagenet-classification-with-deep-convolutional-neural-networks",
+        "citation": "Krizhevsky, A., Sutskever, I., & Hinton, G. E. (2017). ImageNet classification with deep convolutional neural networks. Communications of the ACM, 60(6), 84–90."
+    },
+    {
+        "id": "47",
+        "url": "https://cloud.google.com/blog/products/ai-machine-learning/google-supercharges-machine-learning-tasks-with-custom-chip",
+        "citation": "Jouppi, N. (2016, May 18). Google supercharges machine learning tasks with TPU custom chip. Google Cloud Blog."
+    },
+    {
+        "id": "48",
+        "url": "https://cacm.acm.org/?p=99506",
+        "citation": "Jouppi, N. P., Young, C., Patil, N., & Patterson, D. (2018). A domain-specific architecture for deep neural networks. Communications of the ACM, 61(9)."
+    },
+    {
+        "id": "49",
+        "url": "https://docs.cloud.google.com/tpu/docs/intro-to-tpu",
+        "citation": "Google Cloud. (n.d.). Introduction to Cloud TPU. Google Cloud Documentation."
+    },
+    {
+        "id": "50",
+        "url": "https://www.jstor.org/stable/10.7312/laue16808.4?seq=6",
+        "citation": "Lauer, J. (2017). Introduction. In Creditworthy: A history of consumer surveillance and financial identity in America. Columbia University Press.",
+        "also": [
+            {
+                "label": "JSTOR",
+                "url": "http://www.jstor.org/stable/10.7312/laue16808.4"
+            }
+        ]
+    },
+    {
+        "id": "51",
+        "url": "https://www.encyclopedia.com/finance/encyclopedias-almanacs-transcripts-and-maps/direct-mailing",
+        "citation": "Direct mailing. (n.d.). In Encyclopedia.com."
+    },
+    {
+        "id": "52",
+        "url": "https://www.saturdayeveningpost.com/2019/12/the-junk-mail-men-selling-your-data-for-a-century/",
+        "citation": "Gilmore, N. (2019, December 6). The “junk mail” men: Selling your data for over a century. The Saturday Evening Post."
+    },
+    {
+        "id": "53",
+        "url": "https://cer.business-school.ed.ac.uk/wp-content/uploads/sites/55/2017/03/poon-martha.pdf",
+        "citation": "Poon, M. (2007). Scorecards as devices for consumer credit: The case of Fair, Isaac & Company Incorporated. In M. Callon, Y. Millo, & F. Muniesa (Eds.), Market devices. Blackwell."
+    },
+    {
+        "id": "54",
+        "url": "https://www.jchs.harvard.edu/sites/default/files/babc_04-12.pdf",
+        "citation": "Fishelson-Holstine, H. (2004). The role of credit scoring in increasing homeownership for underserved populations (Working Paper BABC 04-12). Joint Center for Housing Studies, Harvard University."
+    },
+    {
+        "id": "55",
+        "url": "https://archives.lib.duke.edu/catalog/wundermanlester/pdf",
+        "citation": "Rubenstein Library, Duke University Libraries. (n.d.). Guide to the Lester Wunderman papers, 1946–2010."
+    },
+    {
+        "id": "56",
+        "url": "https://encyclopedia.com/books/politics-and-business-magazines/wunderman",
+        "citation": "Wunderman. (n.d.). In International directory of company histories. Encyclopedia.com."
+    },
+    {
+        "id": "57",
+        "url": "https://facts.usps.com/source/historian/",
+        "citation": "United States Postal Service. (n.d.). Postal facts. USPS Historian."
+    },
+    {
+        "id": "58",
+        "url": "https://blogs.loc.gov/inside_adams/2013/06/zip-a-dee-doo-dah-the-zip-code-is-50/",
+        "citation": "Library of Congress. (2013, June). Zip-a-dee-doo-dah: The ZIP code is 50. Inside Adams."
+    },
+    {
+        "id": "59",
+        "url": "https://fee.org/articles/a-reviewers-notebook-the-new-right/",
+        "citation": "Foundation for Economic Education. (n.d.). A reviewer’s notebook: The new right [Review of the book The new right: We’re ready to lead, by R. A. Viguerie]."
+    },
+    {
+        "id": "60",
+        "url": "https://muse.jhu.edu/book/101233",
+        "citation": "Moriyama, T. (2022). Empire of direct mail: How conservative marketing persuaded voters and transformed the grassroots. University Press of Kansas.",
+        "also": [
+            {
+                "label": "JSTOR",
+                "url": "https://www.jstor.org/stable/j.ctv2n4w5r7"
+            },
+            {
+                "label": "DOI",
+                "url": "https://doi.org/10.2307/j.ctv2n4w5r7"
+            }
+        ]
+    },
+    {
+        "id": "61",
+        "url": "https://fhmagazine.org/financial-history-150-summer-2024/0594642001721734026/p19",
+        "citation": "Vanatta, S. H. (2024). The deluge. Financial History, (150), 19, 24.",
+        "also": [
+            {
+                "label": "p. 24",
+                "url": "https://fhmagazine.org/financial-history-150-summer-2024/0594642001721734026/p24"
+            }
+        ]
+    },
+    {
+        "id": "62",
+        "url": "https://postalmuseum.si.edu/exhibition/america%E2%80%99s-mailing-industry-the-united-states-postal-service/1960s-reaching-out-to",
+        "citation": "Smithsonian National Postal Museum. (n.d.). 1960s: Reaching out to industry to level mountains of mail [Online exhibition]. America’s Mailing Industry."
+    },
+    {
+        "id": "63",
+        "url": "https://snaccooperative.org/view/16045019",
+        "citation": "Social Networks and Archival Context. (n.d.). Massachusetts Institute of Technology. Committee on Machine Methods of Computation. SNAC."
+    },
+    {
+        "id": "64",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4254823",
+        "citation": "Singleton, A. D., & Spielman, S. E. (2014). The past, present, and future of geodemographic research in the United States and United Kingdom. The Professional Geographer, 66(4), 558–567."
+    },
+    {
+        "id": "65",
+        "url": "https://sk.sagepub.com/ency/edvol/embed/humangeography/chpt/geodemographics",
+        "citation": "Geodemographics. (n.d.). In Encyclopedia of human geography. SAGE."
+    },
+    {
+        "id": "66",
+        "url": "https://wikipedia.com/wiki/Geodemography",
+        "citation": "Geodemography. (n.d.). In Wikipedia."
+    },
+    {
+        "id": "67",
+        "url": "https://www.researchgate.net/publication/274189528_Private_Lives_and_Public_Surveillance_Social_Control_in_the_Computer_Age",
+        "citation": "Pepinsky, H. E. (1975). [Review of the book Private lives and public surveillance: Social control in the computer age, by J. B. Rule]. Social Forces, 53(4), 669.",
+        "also": [
+            {
+                "label": "DOI",
+                "url": "https://doi.org/10.2307/2576509"
+            }
+        ]
+    },
+    {
+        "id": "68",
+        "url": "https://journals.sagepub.com/doi/full/10.1177/2053951720907632",
+        "citation": "Lauer, J. (2020). Plastic surveillance: Payment cards and the history of transactional data, 1888 to present. Big Data & Society, 7(1), Article 2053951720907632.",
+        "also": [
+            {
+                "label": "DOI",
+                "url": "https://doi.org/10.1177/2053951720907632"
+            }
+        ]
+    },
+    {
+        "id": "69",
+        "url": "https://archivesspace.mit.edu/repositories/2/archival_objects/103089",
+        "citation": "MIT Information Processing Services. (1982–1983). Personnel Department, W. J. Burner: Data processing fundamentals course (Box 9) [Archival material]. Information Processing Services records (AC-0365), Department of Distinctive Collections, MIT Libraries."
+    },
+    {
+        "id": "70",
+        "url": "https://www.kgw.com/article/news/verify/money-verify/fico-first-universal-general-purpose-credit-scores-invented-1989/536-56164106-e439-461e-b0fc-728e24d1135a",
+        "citation": "KGW Verify. (n.d.). Yes, FICO created the first universal credit score in 1989. KGW."
+    },
+    {
+        "id": "71",
+        "url": "https://www.fundinguniverse.com/company-histories/fair-isaac-and-company-history/",
+        "citation": "Fair, Isaac and Company history. (n.d.). In International directory of company histories. FundingUniverse."
+    },
+    {
+        "id": "72",
+        "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2152421",
+        "citation": "Diebold, F. X. (2012). On the origin(s) and development of the term “big data” (PIER Working Paper No. 12-037). SSRN.",
+        "also": [
+            {
+                "label": "DOI",
+                "url": "https://doi.org/10.2139/ssrn.2152421"
+            }
+        ]
+    },
+    {
+        "id": "73",
+        "url": "https://www.usenix.org/conference/1999-usenix-annual-technical-conference/big-data-and-next-wave-infrastress-problems",
+        "citation": "Mashey, J. R. (1999, June). Big data and the next wave of InfraStress problems, solutions, opportunities [Conference presentation]. 1999 USENIX Annual Technical Conference, Monterey, CA, United States."
     },
     {
         "id": "74",
-        "url": "https://direct.mit.edu/books/oa-monograph/6055/Archiving-MachinesFrom-Punch-Cards-to-Platforms",
-        "citation": "Acker, Amelia. Archiving Machines: From Punch Cards to Platforms. The Information Society Series. Cambridge, MA: MIT Press, 2025. Open access. pp. 32, 37. Accessed December 6, 2026. https://direct.mit.edu/books/oa-monograph/6055/Archiving-MachinesFrom-Punch-Cards-to-Platforms."
+        "url": "https://dataprivacylab.org/projects/identifiability/paper1.pdf",
+        "citation": "Sweeney, L. (2000). Simple demographics often identify people uniquely (Data Privacy Working Paper 3). Carnegie Mellon University."
     },
     {
         "id": "75",
-        "url": "https://www2.census.gov/library/working-papers/2011/dir/kraus-01.pdf",
-        "citation": "Kraus, Rebecca S. “Statistical Déjà Vu: The National Data Center Proposal of 1965 and Its Descendants.” U.S. Census Bureau working paper, 2011. Accessed December 6, 2026. https://www2.census.gov/library/working-papers/2011/dir/kraus-01.pdf."
+        "url": "https://www.jstor.org/stable/1321160?seq=1",
+        "citation": "Warren, S. D., & Brandeis, L. D. (1890). The right to privacy. Harvard Law Review, 4(5), 193–220.",
+        "also": [
+            {
+                "label": "DOI",
+                "url": "https://doi.org/10.2307/1321160"
+            }
+        ]
     },
     {
         "id": "76",
-        "url": "https://issues.org/archiving-machines-acker/",
-        "citation": "Acker, Amelia. “How ‘Archive’ Became a Verb.” Issues in Science and Technology. Accessed December 6, 2026. https://issues.org/archiving-machines-acker/."
+        "url": "https://direct.mit.edu/books/oa-monograph/6055/Archiving-MachinesFrom-Punch-Cards-to-Platforms",
+        "citation": "Acker, A. (2025). Archiving machines: From punch cards to platforms. MIT Press."
     },
     {
         "id": "77",
-        "url": "https://www.cambridge.org/core/product/identifier/CBO9781780688459A056/type/BOOK_PART",
-        "citation": "Van Alsenoy, Brendan. “National Data Protection Laws before 1980.” Chapter 3 in Data Protection Law in the EU: Roles, Responsibilities and Liability. Cambridge: Intersentia, 2019. Cambridge Core. Accessed December 6, 2026. https://www.cambridge.org/core/product/identifier/CBO9781780688459A056/type/BOOK_PART."
+        "url": "https://www2.census.gov/library/working-papers/2011/dir/kraus-01.pdf",
+        "citation": "Kraus, R. S. (2011). Statistical déjà vu: The National Data Center proposal of 1965 and its descendants [Working paper]. U.S. Census Bureau."
     },
     {
         "id": "78",
-        "url": "https://www.bpb.de/kurz-knapp/taegliche-dosis-politik/514343/quiz-zum-datenschutz/",
-        "citation": "Bundeszentrale für politische Bildung (German Federal Agency for Civic Education). “Quiz zum Datenschutz” (on the 1970 Hessian Data Protection Act). Accessed December 6, 2026. https://www.bpb.de/kurz-knapp/taegliche-dosis-politik/514343/quiz-zum-datenschutz/."
+        "url": "https://issues.org/archiving-machines-acker/",
+        "citation": "Acker, A. (n.d.). How “archive” became a verb. Issues in Science and Technology."
     },
     {
         "id": "79",
-        "url": "https://datenschutzarchiv.org/fileadmin/Dokumente/1972/01_TB_LfD_Hessen_1971-1972_7-1495_29031972.pdf",
-        "citation": "Hessischer Landtag. Erster Tätigkeitsbericht des Datenschutzbeauftragten (first report of the Hessian data protection commissioner), Drucksache 7/1495, March 29, 1972. Accessed December 6, 2026. https://datenschutzarchiv.org/fileadmin/Dokumente/1972/01_TB_LfD_Hessen_1971-1972_7-1495_29031972.pdf."
+        "url": "https://www.cambridge.org/core/product/identifier/CBO9781780688459A056/type/BOOK_PART",
+        "citation": "Van Alsenoy, B. (2019). National data protection laws before 1980. In Data protection law in the EU: Roles, responsibilities and liability. Intersentia."
     },
     {
         "id": "80",
-        "url": "https://journals.sagepub.com/doi/10.1177/2053951720907632",
-        "citation": "Lauer, Josh. “Plastic Surveillance: Payment Cards and the History of Transactional Data, 1888 to Present.” Big Data & Society 7, no. 1 (2020). Accessed December 6, 2026. https://journals.sagepub.com/doi/10.1177/2053951720907632."
+        "url": "https://www.bpb.de/kurz-knapp/taegliche-dosis-politik/514343/quiz-zum-datenschutz/",
+        "citation": "Bundeszentrale für politische Bildung. (n.d.). Quiz zum Datenschutz [Quiz on data protection]."
     },
     {
         "id": "81",
-        "url": "https://www.marketplace.org/story/2014/04/22/brief-history-credit-score",
-        "citation": "Marketplace. “A Brief History of the Credit Score.” April 22, 2014. Accessed December 6, 2026. https://www.marketplace.org/story/2014/04/22/brief-history-credit-score."
+        "url": "https://datenschutzarchiv.org/fileadmin/Dokumente/1972/01_TB_LfD_Hessen_1971-1972_7-1495_29031972.pdf",
+        "citation": "Hessischer Landtag. (1972, March 29). Erster Tätigkeitsbericht des Datenschutzbeauftragten [First activity report of the data protection commissioner] (Drucksache 7/1495)."
     },
     {
         "id": "82",
-        "url": "https://ag.state.mn.us/Consumer/Publications/UnwantedCredCrdOffers.asp",
-        "citation": "Minnesota Attorney General’s Office. “Tired of Receiving Unwanted Credit Card Offers?” Accessed December 6, 2026. https://ag.state.mn.us/Consumer/Publications/UnwantedCredCrdOffers.asp."
+        "url": "https://www.marketplace.org/story/2014/04/22/brief-history-credit-score",
+        "citation": "Marketplace. (2014, April 22). A brief history of the credit score."
     },
     {
         "id": "83",
-        "url": "https://www.justice.gov/opcl/privacy-act-1974",
-        "citation": "U.S. Department of Justice, Office of Privacy and Civil Liberties. “Privacy Act of 1974.” Accessed December 6, 2026. https://www.justice.gov/opcl/privacy-act-1974."
+        "url": "https://ag.state.mn.us/Consumer/Publications/UnwantedCredCrdOffers.asp",
+        "citation": "Minnesota Attorney General’s Office. (n.d.). Tired of receiving unwanted credit card offers?"
     },
     {
         "id": "84",
-        "url": "https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/EN/1983/12/rs19831215_1bvr020983en.html",
-        "citation": "Federal Constitutional Court of Germany. Judgment of the First Senate of 15 December 1983, 1 BvR 209/83 and others (Census Act). English translation. Accessed December 6, 2026. https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/EN/1983/12/rs19831215_1bvr020983en.html."
+        "url": "https://www.justice.gov/opcl/privacy-act-1974",
+        "citation": "U.S. Department of Justice, Office of Privacy and Civil Liberties. (n.d.). Privacy Act of 1974."
     },
     {
         "id": "85",
-        "url": "https://www.deutschlandmuseum.de/en/history/calendar/1983-04-13-stop-the-census/",
-        "citation": "Deutschlandmuseum. “Stop the Census!” Calendar entry for April 13, 1983. Accessed December 6, 2026. https://www.deutschlandmuseum.de/en/history/calendar/1983-04-13-stop-the-census/."
+        "url": "https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/EN/1983/12/rs19831215_1bvr020983en.html",
+        "citation": "Bundesverfassungsgericht [Federal Constitutional Court of Germany]. (1983, December 15). Judgment of the First Senate, 1 BvR 209/83 (Census Act) [English translation]."
     },
     {
         "id": "86",
-        "url": "https://cyberlaw.ccdcoe.org/wiki/Military_objectives",
-        "citation": "NATO CCDCOE. “Military Objectives.” International Cyber Law: Interactive Toolkit. Accessed December 6, 2026. https://cyberlaw.ccdcoe.org/wiki/Military_objectives."
+        "url": "https://www.deutschlandmuseum.de/en/history/calendar/1983-04-13-stop-the-census/",
+        "citation": "Deutschlandmuseum. (n.d.). Stop the census! [Calendar entry for April 13, 1983]."
     },
     {
         "id": "87",
-        "url": "https://www.cambridge.org/core/journals/israel-law-review/article/abs/military-objectives-20-the-case-for-interpreting-computer-data-as-objects-under-international-humanitarian-law/9DD4F5EBF48CF8C665F7B5E27049E3F7",
-        "citation": "Mačák, Kubo. “Military Objectives 2.0: The Case for Interpreting Computer Data as Objects under International Humanitarian Law.” Israel Law Review 48, no. 1 (2015): 55–80. Accessed December 6, 2026. https://www.cambridge.org/core/journals/israel-law-review/article/abs/military-objectives-20-the-case-for-interpreting-computer-data-as-objects-under-international-humanitarian-law/9DD4F5EBF48CF8C665F7B5E27049E3F7."
+        "url": "https://cyberlaw.ccdcoe.org/wiki/Military_objectives",
+        "citation": "NATO Cooperative Cyber Defence Centre of Excellence. (n.d.). Military objectives. International Cyber Law: Interactive Toolkit."
     },
     {
         "id": "88",
-        "url": "https://academic.oup.com/jcsl/article/28/2/349/7010697",
-        "citation": "Pomson, Ori. “‘Objects’? The Legal Status of Computer Data under International Humanitarian Law.” Journal of Conflict and Security Law 28, no. 2 (2023): 349–387."
+        "url": "https://www.cambridge.org/core/journals/israel-law-review/article/abs/military-objectives-20-the-case-for-interpreting-computer-data-as-objects-under-international-humanitarian-law/9DD4F5EBF48CF8C665F7B5E27049E3F7",
+        "citation": "Mačák, K. (2015). Military objectives 2.0: The case for interpreting computer data as objects under international humanitarian law. Israel Law Review, 48(1), 55–80."
     },
     {
         "id": "89",
-        "url": "https://ssir.org/articles/entry/the_invention_of_digital_civil_society",
-        "citation": "Stanford Social Innovation Review. “The Invention of Digital Civil Society.”"
+        "url": "https://academic.oup.com/jcsl/article/28/2/349/7010697",
+        "citation": "Pomson, O. (2023). “Objects”? The legal status of computer data under international humanitarian law. Journal of Conflict and Security Law, 28(2), 349–387."
     },
     {
         "id": "90",
-        "url": "https://www.eff.org/id/deeplinks/2026/03/welcome-daily-show-viewers-learn-more-about-eff-and-privacys-defender",
-        "citation": "Electronic Frontier Foundation. “Welcome Daily Show Viewers: Learn More About EFF.” March 2026."
+        "url": "https://ssir.org/articles/entry/the_invention_of_digital_civil_society",
+        "citation": "Stanford Social Innovation Review. (n.d.). The invention of digital civil society."
     },
     {
         "id": "91",
-        "url": "https://www.mit.edu/~prz/EN/essays/PGP_30thAnniversary.html",
-        "citation": "Zimmermann, Philip. “PGP Marks 30th Anniversary.” June 6, 2021. "
+        "url": "https://www.eff.org/id/deeplinks/2026/03/welcome-daily-show-viewers-learn-more-about-eff-and-privacys-defender",
+        "citation": "Electronic Frontier Foundation. (2026, March). Welcome Daily Show viewers: Learn more about EFF."
     },
     {
         "id": "92",
-        "url": "https://www.mit.edu/~prz/EN/background/background.html",
-        "citation": "Zimmermann, Philip. “Background.”"
+        "url": "https://www.mit.edu/~prz/EN/essays/PGP_30thAnniversary.html",
+        "citation": "Zimmermann, P. (2021, June 6). PGP marks 30th anniversary."
     },
     {
         "id": "93",
-        "url": "https://archive.epic.org/crypto/clipper",
-        "citation": "Electronic Privacy Information Center. “The Clipper Chip.” EPIC archive."
+        "url": "https://www.mit.edu/~prz/EN/background/background.html",
+        "citation": "Zimmermann, P. (n.d.). Background."
     },
     {
         "id": "94",
-        "url": "https://groups.csail.mit.edu/mac/classes/6.805/articles/crypto/clipper-announcement.html",
-        "citation": "The White House. “White House Announcement of the Clipper Initiative,” April 16, 1993. Archived by MIT 6.805. "
+        "url": "https://archive.epic.org/crypto/clipper",
+        "citation": "Electronic Privacy Information Center. (n.d.). The Clipper Chip. EPIC Archive."
     },
     {
         "id": "95",
-        "url": "https://eff.org/deeplinks/2015/04/clipper-chips-birthday-looking-back-22-years-key-escrow-failures",
-        "citation": "Electronic Frontier Foundation. “On the Clipper Chip’s Birthday, Looking Back on 22 Years of Key Escrow Failures.” April 2015."
+        "url": "https://groups.csail.mit.edu/mac/classes/6.805/articles/crypto/clipper-announcement.html",
+        "citation": "The White House. (1993, April 16). White House announcement of the Clipper initiative [Archived by MIT 6.805]."
     },
     {
         "id": "96",
-        "url": "https://mirrors.mit.edu/torproject/about/history",
-        "citation": "The Tor Project. “History.” MIT mirror. "
+        "url": "https://eff.org/deeplinks/2015/04/clipper-chips-birthday-looking-back-22-years-key-escrow-failures",
+        "citation": "Electronic Frontier Foundation. (2015, April). On the Clipper Chip’s birthday, looking back on 22 years of key escrow failures."
     },
     {
         "id": "97",
-        "url": "https://www.npr.org/2013/10/07/230192042/funding-for-software-to-cloak-web-activity-provokes-concern",
-        "citation": "Abramson, Larry. “Funding for Software to Cloak Web Activity Provokes Concern.” NPR, October 7, 2013."
+        "url": "https://mirrors.mit.edu/torproject/about/history",
+        "citation": "The Tor Project. (n.d.). History."
     },
     {
         "id": "98",
-        "url": "https://thereader.mitpress.mit.edu/the-secret-history-of-tor-how-a-military-project-became-a-lifeline-for-privacy/",
-        "citation": "Collier, Ben. “The Secret History of Tor: How a Military Project Became a Lifeline for Privacy.” The MIT Press Reader."
+        "url": "https://www.npr.org/2013/10/07/230192042/funding-for-software-to-cloak-web-activity-provokes-concern",
+        "citation": "Abramson, L. (2013, October 7). Funding for software to cloak web activity provokes concern. NPR."
     },
     {
         "id": "99",
-        "url": "https://eur-lex.europa.eu/eli/dir/1995/46/oj/eng",
-        "citation": "European Parliament and Council. Directive 95/46/EC on the Protection of Individuals with Regard to the Processing of Personal Data and on the Free Movement of Such Data. October 24, 1995. EUR-Lex. "
+        "url": "https://thereader.mitpress.mit.edu/the-secret-history-of-tor-how-a-military-project-became-a-lifeline-for-privacy/",
+        "citation": "Collier, B. (n.d.). The secret history of Tor: How a military project became a lifeline for privacy. The MIT Press Reader."
     },
     {
         "id": "100",
-        "url": "https://www.govinfo.gov/content/pkg/COMPS-1507/pdf/COMPS-1507.pdf",
-        "citation": "USA PATRIOT Act, Public Law 107–56, 115 Stat. 272 (October 26, 2001), as amended. U.S. Government Publishing Office."
+        "url": "https://eur-lex.europa.eu/eli/dir/1995/46/oj/eng",
+        "citation": "Directive 95/46/EC of the European Parliament and of the Council of 24 October 1995 on the protection of individuals with regard to the processing of personal data and on the free movement of such data. (1995). EUR-Lex."
     },
     {
         "id": "101",
-        "url": "https://ebsco.com/research-starters/law/usa-patriot-act",
-        "citation": "EBSCO Research Starters. “USA PATRIOT Act.” "
+        "url": "https://www.govinfo.gov/content/pkg/COMPS-1507/pdf/COMPS-1507.pdf",
+        "citation": "Uniting and Strengthening America by Providing Appropriate Tools Required to Intercept and Obstruct Terrorism (USA PATRIOT) Act of 2001, Pub. L. No. 107-56, 115 Stat. 272 (2001)."
     },
     {
         "id": "102",
-        "url": "https://FEDERALRESERVE.GOV/boarddocs/rptcongress/UnsolicitedCreditOffers2004.pdf",
-        "citation": "Board of Governors of the Federal Reserve System. Report to the Congress on Further Restrictions on Unsolicited Written Offers of Credit and Insurance. December 2004. "
+        "url": "https://ebsco.com/research-starters/law/usa-patriot-act",
+        "citation": "EBSCO. (n.d.). USA PATRIOT Act. Research Starters."
     },
     {
         "id": "103",
-        "url": "https://consumer.ftc.gov/node/298606",
-        "citation": "Federal Trade Commission. “Prescreened Credit and Insurance Offers.” Consumer Advice. "
+        "url": "https://FEDERALRESERVE.GOV/boarddocs/rptcongress/UnsolicitedCreditOffers2004.pdf",
+        "citation": "Board of Governors of the Federal Reserve System. (2004). Report to the Congress on further restrictions on unsolicited written offers of credit and insurance."
     },
     {
         "id": "104",
-        "url": "https://www.eff.org/press/archives/2006/05/25",
-        "citation": "Electronic Frontier Foundation. “Technician Describes Secret NSA Room at AT&T Facility.” Press release, May 25, 2006. "
+        "url": "https://consumer.ftc.gov/node/298606",
+        "citation": "Federal Trade Commission. (n.d.). Prescreened credit and insurance offers. Consumer Advice."
     },
     {
         "id": "105",
-        "url": "https://www.pbs.org/wgbh/pages/frontline/homefront/interviews/klein.html",
-        "citation": "FRONTLINE. “Interview: Mark Klein.” Spying on the Home Front, PBS, 2007. "
+        "url": "https://www.eff.org/press/archives/2006/05/25",
+        "citation": "Electronic Frontier Foundation. (2006, May 25). Technician describes secret NSA room at AT&T facility [Press release]."
     },
     {
         "id": "106",
-        "url": "https://techcrunch.com/?p=2980839",
-        "citation": "TechCrunch. “AT&T Technician Mark Klein, Who Exposed Secret NSA Spying, Dies.” March 2025. "
+        "url": "https://www.pbs.org/wgbh/pages/frontline/homefront/interviews/klein.html",
+        "citation": "FRONTLINE. (2007). Interview: Mark Klein. In Spying on the home front. PBS."
     },
     {
         "id": "107",
-        "url": "https://fortune.com/2018/04/10/facebook-cambridge-analytica-what-happened/",
-        "citation": "Fortune. “Facebook Cambridge Analytica Scandal: 10 Questions Answered.” April 10, 2018. "
+        "url": "https://techcrunch.com/?p=2980839",
+        "citation": "TechCrunch. (2025, March). AT&T technician Mark Klein, who exposed secret NSA spying, dies."
     },
     {
         "id": "108",
+        "url": "https://fortune.com/2018/04/10/facebook-cambridge-analytica-what-happened/",
+        "citation": "Fortune. (2018, April 10). Facebook Cambridge Analytica scandal: 10 questions answered."
+    },
+    {
+        "id": "109",
         "url": "https://www.wikipedia.org/wiki/This_Is_Your_Digital_Life",
-        "citation": "“Facebook–Cambridge Analytica Data Scandal.” Wikipedia. "
-    },
-    {
-        "id": "111",
-        "url": "https://www.ibm.com/history/ctr-and-ibm",
-        "citation": "IBM. “CTR and IBM.”"
-    },
-    {
-        "id": "112",
-        "url": "https://www.wikipedia.org/wiki/UNIVAC_I",
-        "citation": "“UNIVAC I.”"
-    },
-    {
-        "id": "113",
-        "url": "https://www.ibm.com/history/700",
-        "citation": "IBM. “The IBM 700 Series.”"
-    },
-    {
-        "id": "114",
-        "url": "https://columbia.edu/cu/computinghistory/701.html",
-        "citation": "Columbia University Computing History. “The IBM 701 Defense Calculator.”"
-    },
-    {
-        "id": "115",
-        "url": "https://www.computerhistory.org/storageengine/whirlwind-computer-debuts-core-memory/",
-        "citation": "Computer History Museum. “1953: Whirlwind Computer Debuts Core Memory.” The Storage Engine."
-    },
-    {
-        "id": "116",
-        "url": "https://columbia.edu/cu/computinghistory/704.html",
-        "citation": "Columbia University Computing History. “The IBM 704.”"
-    },
-    {
-        "id": "117",
-        "url": "https://en.wikipedia.org/wiki/IBM_704",
-        "citation": "“IBM 704.” Wikipedia. Accessed December 6, 2026. https://en.wikipedia.org/wiki/IBM_704."
-    },
-    {
-        "id": "118",
-        "url": "https://www.computerhistory.org/revolution/story/233",
-        "citation": "Computer History Museum. “The First Disk Drive: RAMAC 350.” Revolution. Accessed December 6, 2026. https://www.computerhistory.org/revolution/story/233. See also “1956: First Commercial Hard Disk Drive Shipped,” The Storage Engine: https://www.computerhistory.org/storageengine/first-commercial-hard-disk-drive-shipped/."
-    },
-    {
-        "id": "119",
-        "url": "https://www.asme.org/about-asme/engineering-history/landmarks/90-IBM-350-RAMAC-Disk-File",
-        "citation": "ASME. “#90 IBM 350 RAMAC Disk File.” Engineering History Landmarks. Accessed December 6, 2026. https://www.asme.org/about-asme/engineering-history/landmarks/90-IBM-350-RAMAC-Disk-File."
-    },
-    {
-        "id": "120",
-        "url": "https://airandspace.si.edu/stories/editorial/apollo-guidance-computer-and-first-silicon-chips",
-        "citation": "Smithsonian National Air and Space Museum. “The Apollo Guidance Computer and the First Silicon Chips.” October 14, 2015. Accessed December 6, 2026. https://airandspace.si.edu/stories/editorial/apollo-guidance-computer-and-first-silicon-chips."
-    },
-    {
-        "id": "121",
-        "url": "https://www.computerhistory.org/semiconductor/timeline/1962-Apollo.html",
-        "citation": "Computer History Museum. “1962: Aerospace Systems Are the First Applications for ICs in Computers.” The Silicon Engine. Accessed December 6, 2026. https://www.computerhistory.org/semiconductor/timeline/1962-Apollo.html."
-    },
-    {
-        "id": "122",
-        "url": "https://web.mit.edu/AEROASTRO/news/magazine/aeroastro6/mit-apollo.html",
-        "citation": "MIT Department of Aeronautics and Astronautics. “MIT and Apollo.” AeroAstro magazine, no. 6. Accessed December 6, 2026. https://web.mit.edu/AEROASTRO/news/magazine/aeroastro6/mit-apollo.html."
-    },
-    {
-        "id": "123",
-        "url": "https://pages.cs.wisc.edu/~markhill/restricted/electronics65_moore.pdf",
-        "citation": "Moore, Gordon E. “Cramming More Components onto Integrated Circuits.” Electronics 38, no. 8 (April 19, 1965). Accessed December 6, 2026. https://pages.cs.wisc.edu/~markhill/restricted/electronics65_moore.pdf."
-    },
-    {
-        "id": "124",
-        "url": "https://www.computerhistory.org/semiconductor/timeline/1965-Moore.html",
-        "citation": "Computer History Museum. “1965: ‘Moore’s Law’ Predicts the Future of Integrated Circuits.” The Silicon Engine. Accessed December 6, 2026. https://www.computerhistory.org/semiconductor/timeline/1965-Moore.html."
-    },
-    {
-        "id": "125",
-        "url": "https://www.lk.cs.ucla.edu/internet_first_words.html",
-        "citation": "Kleinrock, Leonard. “The Day the Infant Internet Uttered Its First Words.” UCLA. Accessed November 22, 2026. https://www.lk.cs.ucla.edu/internet_first_words.html."
-    },
-    {
-        "id": "126",
-        "url": "https://sri.com/hoi/arpanet/",
-        "citation": "SRI International. “ARPANET.” Accessed November 22, 2026. https://sri.com/hoi/arpanet/."
-    },
-    {
-        "id": "127",
-        "url": "https://www.historyofinformation.com/detail.php?id=2318",
-        "citation": "HistoryofInformation.com. “IBM Performs the First Test of Magnetic Stripe Transaction Card Technology.” Accessed November 22, 2026. https://www.historyofinformation.com/detail.php?id=2318."
-    },
-    {
-        "id": "128",
-        "url": "https://ibm.com/history/magnetic-stripe",
-        "citation": "IBM. “The Magnetic Stripe.” IBM History. Accessed November 22, 2026. https://ibm.com/history/magnetic-stripe."
-    },
-    {
-        "id": "129",
-        "url": "https://rd.springer.com/chapter/10.1007/978-1-84996-139-4_4",
-        "citation": "Stearns, David L. “Automating Authorization: BASE.” In Electronic Value Exchange: Origins of the VISA Electronic Payment System. History of Computing. London: Springer, 2011. Accessed November 22, 2026. https://rd.springer.com/chapter/10.1007/978-1-84996-139-4_4."
-    },
-    {
-        "id": "130",
-        "url": "https://www.computerhistory.org/storageengine/semiconductors-compete-with-magnetic-cores/",
-        "citation": "Computer History Museum. “1970: Semiconductors Compete with Magnetic Cores.” The Storage Engine. Accessed November 22, 2026. https://www.computerhistory.org/storageengine/semiconductors-compete-with-magnetic-cores/."
-    },
-    {
-        "id": "131",
-        "url": "https://web.eecs.umich.edu/~michjc/eecs584/Papers/codd_1970.pdf",
-        "citation": "Codd, E. F. “A Relational Model of Data for Large Shared Data Banks.” Communications of the ACM 13, no. 6 (June 1970): 377–387. Accessed November 22, 2026. https://web.eecs.umich.edu/~michjc/eecs584/Papers/codd_1970.pdf."
-    },
-    {
-        "id": "132",
-        "url": "https://www.ibm.com/history/relational-database",
-        "citation": "IBM. “The Relational Database.” IBM History. Accessed November 22, 2026. https://www.ibm.com/history/relational-database."
-    },
-    {
-        "id": "133",
-        "url": "https://www.intel.com/content/www/us/en/history/museum-story-of-intel-4004.html",
-        "citation": "Intel. “Intel’s First Microprocessor.” Intel Museum. Accessed December 6, 2026. https://www.intel.com/content/www/us/en/history/museum-story-of-intel-4004.html."
-    },
-    {
-        "id": "134",
-        "url": "https://universemagazine.com/en/intel-4004-2300-transistors-that-transformed-the-world/",
-        "citation": "Universe Magazine. “Intel 4004: 2,300 Transistors That Transformed the World.” Accessed December 6, 2026. https://universemagazine.com/en/intel-4004-2300-transistors-that-transformed-the-world/."
-    },
-    {
-        "id": "135",
-        "url": "https://processordb.mit.edu/cpu/9700",
-        "citation": "MIT FutureTech. MIT Processor Database, entry 9700 (Intel 4004). Accessed December 6, 2026. https://processordb.mit.edu/cpu/9700."
-    },
-    {
-        "id": "136",
-        "url": "https://history.com/this-day-in-history/june-26/barcode-scanner-invention-first-use",
-        "citation": "HISTORY.com Editors. “Pack of Chewing Gum Becomes First-Ever Item Scanned with a UPC Barcode.” HISTORY, A&E Television Networks. Accessed November 22, 2026. https://history.com/this-day-in-history/june-26/barcode-scanner-invention-first-use."
-    },
-    {
-        "id": "137",
-        "url": "https://www.ibm.com/mx-es/history/upc",
-        "citation": "IBM. “The UPC.” IBM History. Accessed November 22, 2026. https://www.ibm.com/mx-es/history/upc."
-    },
-    {
-        "id": "138",
-        "url": "https://carleton.ca/scs/vintage-computing/item/vin29/",
-        "citation": "Carleton University School of Computer Science. “IBM 5150 (Original PC).” Vintage Computing collection. Accessed November 22, 2026. https://carleton.ca/scs/vintage-computing/item/vin29/."
-    },
-    {
-        "id": "139",
-        "url": "https://en.wikipedia.org/wiki/DBC_1012",
-        "citation": "“DBC 1012.” Wikipedia. Accessed November 22, 2026. https://en.wikipedia.org/wiki/DBC_1012."
-    },
-    {
-        "id": "140",
-        "url": "https://www.computerhistory.org/revolution/story/73",
-        "citation": "Computer History Museum. “The Connection Machine.” Revolution. Accessed November 22, 2026. https://www.computerhistory.org/revolution/story/73."
-    },
-    {
-        "id": "141",
-        "url": "https://historyofinformation.com/detail.php?id=5464",
-        "citation": "HistoryofInformation.com. “Connection Machine CM-1.” Accessed November 22, 2026. https://historyofinformation.com/detail.php?id=5464."
-    },
-    {
-        "id": "142",
-        "url": "https://dspace.mit.edu/handle/1721.1/14719",
-        "citation": "Hillis, W. Daniel. “The Connection Machine.” PhD thesis, Massachusetts Institute of Technology, 1985 (degree awarded 1988). Thesis supervisor: Gerald Sussman. DSpace@MIT. Accessed December 6, 2026. https://dspace.mit.edu/handle/1721.1/14719."
-    },
-    {
-        "id": "143",
-        "url": "https://www.techspot.com/article/2689-ati-technologies-history/",
-        "citation": "TechSpot. “The History of ATI Technologies.” Accessed December 6, 2026. https://www.techspot.com/article/2689-ati-technologies-history/."
-    },
-    {
-        "id": "144",
-        "url": "https://www.dosdays.co.uk/topics/Manufacturers/ati.php",
-        "citation": "DOS Days. “ATi Technologies.” Accessed December 6, 2026. https://www.dosdays.co.uk/topics/Manufacturers/ati.php."
-    },
-    {
-        "id": "145",
-        "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/1987/CSD-87-391.html",
-        "citation": "Patterson, David A., Garth Gibson, and Randy H. Katz. “A Case for Redundant Arrays of Inexpensive Disks (RAID).” Technical Report UCB/CSD-87-391, UC Berkeley, December 1987. Accessed November 22, 2026. https://www2.eecs.berkeley.edu/Pubs/TechRpts/1987/CSD-87-391.html. Published at SIGMOD 1988; assigned reading in MIT 6.033: https://web.mit.edu/6.033/2015/wwwdocs/papers/Patterson88.pdf."
-    },
-    {
-        "id": "146",
-        "url": "https://www.teradata.com/blogs/is-the-centralized-data-warehouse-dead",
-        "citation": "Teradata. “Is the Centralized Data Warehouse Dead?” Teradata blog. Accessed December 6, 2026. https://www.teradata.com/blogs/is-the-centralized-data-warehouse-dead."
-    },
-    {
-        "id": "147",
-        "url": "https://www.fool.com/investing/general/2013/02/27/what-makes-teradata-one-of-americas-best-companies.aspx",
-        "citation": "The Motley Fool. “What Makes Teradata One of America’s Best Companies.” February 27, 2013. Accessed December 6, 2026. https://www.fool.com/investing/general/2013/02/27/what-makes-teradata-one-of-americas-best-companies.aspx."
-    },
-    {
-        "id": "148",
-        "url": "https://wordspy.com/words/big-data",
-        "citation": "Word Spy. “Big Data.” Accessed November 22, 2026. https://wordspy.com/words/big-data."
-    },
-    {
-        "id": "149",
-        "url": "https://arxiv.org/pdf/2008.05835",
-        "citation": "Diebold, Francis X. “‘Big Data’ and Its Origins.” arXiv:2008.05835. Accessed November 22, 2026. https://arxiv.org/pdf/2008.05835."
-    },
-    {
-        "id": "150",
-        "url": "https://www.microsoft.com/en-us/research/publication/scaling-to-very-very-large-corpora-for-natural-language-disambiguation/",
-        "citation": "Banko, Michele, and Eric Brill. “Scaling to Very Very Large Corpora for Natural Language Disambiguation.” Proceedings of ACL 2001. Accessed November 22, 2026. https://www.microsoft.com/en-us/research/publication/scaling-to-very-very-large-corpora-for-natural-language-disambiguation/."
-    },
-    {
-        "id": "151",
-        "url": "https://www.usenix.org/legacy/events/osdi04/tech/full_papers/dean/dean_html/index.html",
-        "citation": "Dean, Jeffrey, and Sanjay Ghemawat. “MapReduce: Simplified Data Processing on Large Clusters.” OSDI ’04, USENIX, 2004. Accessed November 22, 2026. https://www.usenix.org/legacy/events/osdi04/tech/full_papers/dean/dean_html/index.html."
-    },
-    {
-        "id": "152",
-        "url": "https://www.microsoft.com/en-us/research/?p=1041987",
-        "citation": "Esmaeilzadeh, Hadi, et al. “Dark Silicon and the End of Multicore Scaling.” ISCA 2011. Microsoft Research. Accessed December 6, 2026. https://www.microsoft.com/en-us/research/?p=1041987."
-    },
-    {
-        "id": "153",
-        "url": "https://icml.cc/imls/conferences/2009/papers/218.pdf",
-        "citation": "Raina, Rajat, Anand Madhavan, and Andrew Y. Ng. “Large-Scale Deep Unsupervised Learning Using Graphics Processors.” ICML 2009. Accessed December 6, 2026. https://icml.cc/imls/conferences/2009/papers/218.pdf."
-    },
-    {
-        "id": "154",
-        "url": "https://cacm.acm.org/research/imagenet-classification-with-deep-convolutional-neural-networks",
-        "citation": "Krizhevsky, Alex, Ilya Sutskever, and Geoffrey E. Hinton. “ImageNet Classification with Deep Convolutional Neural Networks.” Communications of the ACM. Accessed November 22, 2026. https://cacm.acm.org/research/imagenet-classification-with-deep-convolutional-neural-networks."
-    },
-    {
-        "id": "155",
-        "url": "https://cloud.google.com/blog/products/ai-machine-learning/google-supercharges-machine-learning-tasks-with-custom-chip",
-        "citation": "Jouppi, Norm. “Google Supercharges Machine Learning Tasks with TPU Custom Chip.” Google Cloud Blog, May 18, 2016. Accessed November 22, 2026. https://cloud.google.com/blog/products/ai-machine-learning/google-supercharges-machine-learning-tasks-with-custom-chip."
-    },
-    {
-        "id": "156",
-        "url": "https://cacm.acm.org/?p=99506",
-        "citation": "Jouppi, Norman P., Cliff Young, Nishant Patil, and David Patterson. “A Domain-Specific Architecture for Deep Neural Networks.” Communications of the ACM 61, no. 9 (2018). Accessed November 22, 2026. https://cacm.acm.org/?p=99506."
-    },
-    {
-        "id": "157",
-        "url": "https://docs.cloud.google.com/tpu/docs/intro-to-tpu",
-        "citation": "Google Cloud. “Introduction to Cloud TPU.” Google Cloud documentation. Accessed December 6, 2026. https://docs.cloud.google.com/tpu/docs/intro-to-tpu."
-    },
-    {
-        "id": "158",
-        "url": "https://www.kgw.com/article/news/verify/money-verify/fico-first-universal-general-purpose-credit-scores-invented-1989/536-56164106-e439-461e-b0fc-728e24d1135a",
-        "citation": "KGW Verify. “Yes, FICO Created the First Universal Credit Score in 1989.” Accessed December 6, 2026. https://www.kgw.com/article/news/verify/money-verify/fico-first-universal-general-purpose-credit-scores-invented-1989/536-56164106-e439-461e-b0fc-728e24d1135a."
-    },
-    {
-        "id": "159",
-        "url": "https://www.fundinguniverse.com/company-histories/fair-isaac-and-company-history/",
-        "citation": "“Fair, Isaac and Company History.” International Directory of Company Histories, via FundingUniverse. Accessed December 6, 2026. https://www.fundinguniverse.com/company-histories/fair-isaac-and-company-history/."
-    },
-    {
-        "id": "160",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4254823",
-        "citation": "Singleton, Alexander D., and Seth E. Spielman. “The Past, Present and Future of Geodemographic Research in the United States and United Kingdom.” The Professional Geographer 66, no. 4 (2014): 558–567. PubMed Central. Accessed December 6, 2026. https://pmc.ncbi.nlm.nih.gov/articles/PMC4254823."
-    },
-    {
-        "id": "161",
-        "url": "https://sk.sagepub.com/ency/edvol/embed/humangeography/chpt/geodemographics",
-        "citation": "“Geodemographics.” Encyclopedia of Human Geography. SAGE. Accessed December 6, 2026. https://sk.sagepub.com/ency/edvol/embed/humangeography/chpt/geodemographics."
-    },
-    {
-        "id": "162",
-        "url": "https://wikipedia.com/wiki/Geodemography",
-        "citation": "“Geodemography.” Wikipedia. Accessed December 6, 2026. https://wikipedia.com/wiki/Geodemography."
-    },
-    {
-        "id": "163",
-        "url": "https://fhmagazine.org/financial-history-150-summer-2024/0594642001721734026/p19",
-        "citation": "Vanatta, Sean H. “The Deluge.” Financial History, no. 150 (Summer 2024): 19, 24. Museum of American Finance. Accessed November 22, 2026. https://fhmagazine.org/financial-history-150-summer-2024/0594642001721734026/p19. Continued on p. 24: https://fhmagazine.org/financial-history-150-summer-2024/0594642001721734026/p24."
-    },
-    {
-        "id": "164",
-        "url": "https://postalmuseum.si.edu/exhibition/america%E2%80%99s-mailing-industry-the-united-states-postal-service/1960s-reaching-out-to",
-        "citation": "Smithsonian National Postal Museum. “1960s: Reaching Out to Industry to Level Mountains of Mail.” America’s Mailing Industry (online exhibition). Accessed November 22, 2026. https://postalmuseum.si.edu/exhibition/america%E2%80%99s-mailing-industry-the-united-states-postal-service/1960s-reaching-out-to."
-    },
-     {
-        "id": "165",
-        "url": "https://www.encyclopedia.com/finance/encyclopedias-almanacs-transcripts-and-maps/direct-mailing",
-        "citation": "“Direct Mailing.” Encyclopedia.com. Accessed November 22, 2026. https://www.encyclopedia.com/finance/encyclopedias-almanacs-transcripts-and-maps/direct-mailing."
-    },
-    {
-        "id": "166",
-        "url": "https://www.saturdayeveningpost.com/2019/12/the-junk-mail-men-selling-your-data-for-a-century/",
-        "citation": "Gilmore, Nicholas. “The ‘Junk Mail’ Men: Selling Your Data for over a Century.” Saturday Evening Post, December 6, 2019. https://www.saturdayeveningpost.com/2019/12/the-junk-mail-men-selling-your-data-for-a-century/."
-    },
-    {
-        "id": "167",
-        "url": "https://cer.business-school.ed.ac.uk/wp-content/uploads/sites/55/2017/03/poon-martha.pdf",
-        "citation": "Poon, Martha. “Scorecards as Devices for Consumer Credit: The Case of Fair, Isaac & Company Incorporated.” In Market Devices, edited by Michel Callon, Yuval Millo and Fabian Muniesa. Oxford: Blackwell, 2007. Preprint via University of Edinburgh. Accessed December 6, 2026. https://cer.business-school.ed.ac.uk/wp-content/uploads/sites/55/2017/03/poon-martha.pdf."
-    },
-    {
-        "id": "168",
-        "url": "https://www.jchs.harvard.edu/sites/default/files/babc_04-12.pdf",
-        "citation": "Fishelson-Holstine, Hollis. “The Role of Credit Scoring in Increasing Homeownership for Underserved Populations.” Working Paper BABC 04-12, Joint Center for Housing Studies, Harvard University, February 2004. Accessed December 6, 2026. https://www.jchs.harvard.edu/sites/default/files/babc_04-12.pdf."
-    },
-    {
-        "id": "169",
-        "url": "https://archives.lib.duke.edu/catalog/wundermanlester/pdf",
-        "citation": "Duke University Libraries, Rubenstein Library. “Guide to the Lester Wunderman Papers, 1946–2010.” Accessed November 22, 2026. https://archives.lib.duke.edu/catalog/wundermanlester/pdf."
-    },
-    {
-        "id": "170",
-        "url": "https://encyclopedia.com/books/politics-and-business-magazines/wunderman",
-        "citation": "“Wunderman.” International Directory of Company Histories, via Encyclopedia.com. Accessed December 6, 2026. https://encyclopedia.com/books/politics-and-business-magazines/wunderman."
-    },
-    {
-        "id": "171",
-        "url": "https://facts.usps.com/source/historian/",
-        "citation": "United States Postal Service, Historian. Postal Facts. Accessed December 6, 2026. https://facts.usps.com/source/historian/."
-    },
-    {
-        "id": "172",
-        "url": "https://blogs.loc.gov/inside_adams/2013/06/zip-a-dee-doo-dah-the-zip-code-is-50/",
-        "citation": "Library of Congress. “Zip-a-Dee-Doo-Dah: The ZIP Code Is 50.” Inside Adams blog, June 2013. Accessed December 6, 2026. https://blogs.loc.gov/inside_adams/2013/06/zip-a-dee-doo-dah-the-zip-code-is-50/."
-    },
-    {
-        "id": "173",
-        "url": "https://fee.org/articles/a-reviewers-notebook-the-new-right/",
-        "citation": "Foundation for Economic Education. “A Reviewer’s Notebook: The New Right” (review of Richard A. Viguerie, The New Right: We’re Ready to Lead). Accessed December 6, 2026. https://fee.org/articles/a-reviewers-notebook-the-new-right/."
-    },
-    {
-        "id": "174",
-        "url": "https://muse.jhu.edu/book/101233",
-        "citation": "Moriyama, Takahito. Empire of Direct Mail: How Conservative Marketing Persuaded Voters and Transformed the Grassroots. Lawrence: University Press of Kansas, 2022. Project MUSE (open access). Accessed December 6, 2026. https://muse.jhu.edu/book/101233."
+        "citation": "Facebook–Cambridge Analytica data scandal. (n.d.). In Wikipedia."
     }
 ]

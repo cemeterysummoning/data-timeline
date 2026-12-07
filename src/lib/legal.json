@@ -3,15 +3,17 @@
         "year": 1890,
         "title": "The beginnings of Legal Privacy",
         "description": "Justices Samuel D. Warren II and Louis Brandeis write “The Right to Privacy,” in which they emphasize the role of a legally defined and protected right to privacy amidst the development of new technologies that mechanized and otherwise accelerated the proliferation of information, such as photography and widespread circulation of newspaper print.",
-        "source": ["12"]
+        "source": [
+            "75"
+        ]
     },
-        {
+    {
         "year": 1962,
         "title": "Toward a National Data Center",
         "description": "The Social Science Research Council studied how machine-readable data held by federal agencies, universities, and research institutions could serve social research. The study grew into a proposal for a “National Data Center.”",
         "source": [
-            "74",
-            "75"
+            "76",
+            "77"
         ]
     },
     {
@@ -19,8 +21,8 @@
         "title": "Three billion federal records",
         "description": "A Senate subcommittee surveyed what federal agencies collected about citizens and found more than three billion records on nearly every living American, and on many who had died.",
         "source": [
-            "74",
-            "76"
+            "76",
+            "78"
         ]
     },
     {
@@ -28,9 +30,9 @@
         "title": "Hesse’s Data Protection Act",
         "description": "The German state of Hesse passed the world’s first data protection law, regulating how the public sector handled personal data, partly to reassure the public ahead of a census. It took effect on October 13, 1970.",
         "source": [
-            "77",
-            "78",
-            "79"
+            "79",
+            "80",
+            "81"
         ]
     },
     {
@@ -38,9 +40,9 @@
         "title": "The Fair Credit Reporting Act",
         "description": "Congress regulated how credit reporting agencies collect and share consumer data, aiming for privacy and accuracy. The act also allowed credit bureaus to sell “prescreened” lists that card issuers used to mail unsolicited offers.",
         "source": [
-            "80",
-            "81",
-            "82"
+            "68",
+            "82",
+            "83"
         ]
     },
     {
@@ -48,7 +50,7 @@
         "title": "The Privacy Act",
         "description": "Congress passed the Privacy Act, a code of fair information practices for federal agencies’ records on individuals. Agencies may not disclose a person’s record without written consent, except in listed cases, and people can see and correct their own files.",
         "source": [
-            "83"
+            "84"
         ]
     },
     {
@@ -56,8 +58,8 @@
         "title": "A right to informational self-determination",
         "description": "After citizens challenged West Germany’s 1983 census, the Constitutional Court struck down its data-sharing rules and recognized a right to “informational self-determination”: people decide on the disclosure and use of their data. The census waited until 1987.",
         "source": [
-            "84",
-            "85"
+            "85",
+            "86"
         ]
     },
     {
@@ -65,9 +67,9 @@
         "title": "Is data an “object”?",
         "description": "The International Committee of the Red Cross defined an “object” as visible and tangible in its 1987 Geneva Conventions commentary. Some experts say this excludes data under the laws of war; others say it only separates things from ideas.",
         "source": [
-            "86",
             "87",
-            "88"
+            "88",
+            "89"
         ]
     },
     {
@@ -75,8 +77,8 @@
         "title": "The Electronic Frontier Foundation",
         "description": "After the Secret Service seized Steve Jackson Games’ computers, Mitch Kapor and John Perry Barlow founded the EFF. In the resulting case, a court first held that email deserves at least the protection of phone calls.",
         "source": [
-            "89",
-            "90"
+            "90",
+            "91"
         ]
     },
     {
@@ -84,8 +86,8 @@
         "title": "PGP and the crypto wars",
         "description": "Phil Zimmermann released PGP email encryption on June 6, 1991, as a human rights tool. He was investigated for violating arms export law; the case was dropped in 1996, and US export limits on encryption collapsed in 2000.",
         "source": [
-            "91",
-            "92"
+            "92",
+            "93"
         ]
     },
     {
@@ -93,9 +95,9 @@
         "title": "The Clipper Chip",
         "description": "The White House proposed an NSA-designed encryption chip with keys held in escrow so law enforcement could wiretap. It met wide opposition, and researchers found security flaws. MIT’s 6.805 course archived the announcement.",
         "source": [
-            "93",
             "94",
-            "95"
+            "95",
+            "96"
         ]
     },
     {
@@ -103,9 +105,9 @@
         "title": "From Navy project to Tor",
         "description": "Naval Research Laboratory researchers developed onion routing in the mid-1990s to protect US intelligence communications. The code was released freely in 2004 as Tor. Later, parts of the US government funded Tor while the NSA tried to break it.",
         "source": [
-            "96",
             "97",
-            "98"
+            "98",
+            "99"
         ]
     },
     {
@@ -113,7 +115,7 @@
         "title": "The EU defines personal data",
         "description": "The EU Data Protection Directive gave the first legal definition of personal data, to protect individuals as data processing grew in scale.",
         "source": [
-            "99"
+            "100"
         ]
     },
     {
@@ -121,8 +123,8 @@
         "title": "The USA PATRIOT Act",
         "description": "Passed after the September 11 attacks, the Act expanded government access to records. Its most debated part, Section 215, allowed access to business records, and the ACLU and the American Library Association opposed it.",
         "source": [
-            "100",
-            "101"
+            "101",
+            "102"
         ]
     },
     {
@@ -130,8 +132,8 @@
         "title": "Credit offers by census tract",
         "description": "Reporting to Congress, the Federal Reserve found Americans receive several billion written credit offers a year, mostly prescreened from credit bureau files, and analyzed who receives them by census tract income, race and ethnicity.",
         "source": [
-            "102",
-            "103"
+            "103",
+            "104"
         ]
     },
     {
@@ -139,9 +141,9 @@
         "title": "Room 641A",
         "description": "AT&T technician Mark Klein went public with documents he said showed the NSA copying internet backbone traffic in a secret room at AT&T’s San Francisco facility. The Electronic Frontier Foundation sued, and the case was eventually dismissed.",
         "source": [
-            "104",
             "105",
-            "106"
+            "106",
+            "107"
         ]
     },
     {
@@ -149,8 +151,8 @@
         "title": "Cambridge Analytica",
         "description": "A Facebook quiz app taken by about 300,000 people also collected data on their friends, about 87 million profiles in all, which was used for political targeting. Half a century earlier, political donor lists were copied by hand.",
         "source": [
-            "107",
-            "108"
+            "108",
+            "109"
         ]
     }
 ]
