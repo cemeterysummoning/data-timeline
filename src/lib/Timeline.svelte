@@ -46,7 +46,7 @@
     );
     }
 
-    const laneHeight = 200;
+    const laneHeight = 225;
     // @ts-ignore
 
     // @ts-ignore
@@ -90,7 +90,7 @@
 
     <div class="axis"></div>
 
-    {#each [1840, 1850, 1860, 1870, 1880, 1890, 1900, 1920, 1940, 1950, 1960, 1980, 2000, 2020] as year}
+    {#each [1840, 1850, 1860, 1870, 1880, 1890, 1900, 1910, 1920, 1930, 1940, 1950, 1960, 1970, 1980, 1990, 2000, 2010, 2020] as year}
       <div
         class="year-marker"
         style={`left: ${getX(year)}px`}
@@ -167,6 +167,7 @@
     transform: translateX(-50%);
     height: 15px;
     border-left: 1px solid #252720;
+    z-index: 0;
   }
 
   .year-marker span {
@@ -207,7 +208,7 @@
   transform: translateX(-50%);
   background: var(--accent);
   border: 1px solid #252720;
-  z-index: 2;
+  z-index: 0;
 }
 
 /* Cards above connectors */
