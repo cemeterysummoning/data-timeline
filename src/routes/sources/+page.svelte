@@ -6,8 +6,8 @@
         url: s.url,
         citation: s.citation
     // @ts-ignore
-    //})).sort((a, b) => a.citation.localeCompare(b.citation));
-    })).sort((a, b) => parseInt(a.id, 10) - parseInt(b.id, 10));
+    })).sort((a, b) => a.citation.localeCompare(b.citation));
+    //})).sort((a, b) => parseInt(a.id, 10) - parseInt(b.id, 10));
 </script>
 <h1>Sources</h1>
 <br>
